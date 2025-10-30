@@ -1,0 +1,2997 @@
+ligues:
+- name: AUVERGNE-RHÔNE-ALPES
+  comites:
+  - name: Ain
+    clubs:
+    - id: '019560'
+      name: AMBERIEU VOLLEY BALL
+    - id: '015365'
+      name: ASS SPORTIVE DE LAGNIEU
+    - id: '015373'
+      name: ASSOCIATION SPORTIVE ARBENT VOLLEY-BALL
+    - id: '015367'
+      name: BOURG VOLLEY
+    - id: '015372'
+      name: L'ENVOLLEY 01
+    - id: '019241'
+      name: SAINT-MAURICE COTIERE VOLLEY
+    - id: '018761'
+      name: SMASH CLUB BUISSARD
+    - id: '015366'
+      name: VOLLEY CLUB MEXIMIEUX
+    - id: '015374'
+      name: VOLLEY'N CO CHATILLON
+  - name: Allier
+    clubs:
+    - id: '030037'
+      name: AS COLLEGE SAINT- DOMINIQUE
+    - id: '030039'
+      name: AS LYCEE JEAN MONNET
+    - id: '035229'
+      name: AS SP MOULINOISE
+    - id: '030038'
+      name: GROUPE YZEURE MIXTE
+    - id: '034954'
+      name: STADE MONTLUCONNAIS
+    - id: '030027'
+      name: V.B. DISTRICT VICHYSSOIS
+  - name: Ardèche
+    clubs:
+    - id: '077986'
+      name: 2GVB-GUILHERAND-GRANGES VOLLEY-BALL
+    - id: '077979'
+      name: AS. VOLLEY OUVERT PRIVAS
+    - id: '079102'
+      name: F.R.J.E.P. CHARNAS
+    - id: '077976'
+      name: US ALBENASSIENNE V.B.
+    - id: '077980'
+      name: VB SAINT-JUST/SAINT-MARCEL
+  - name: Cantal
+    clubs:
+    - id: '0157284'
+      name: AURILLAC V.B.
+    - id: '0157285'
+      name: MAURIAC VOLLEY
+    - id: '0157231'
+      name: SPORTING CHEMINOT ATHLETIQUE AURILLACOIS
+    - id: '0157292'
+      name: VIC VOLLEY-BALL
+    - id: '0157293'
+      name: VOLLEY BALL CLUB DU CARLADEZ
+  - name: Drôme
+    clubs:
+    - id: '0269591'
+      name: AS.SP.LA MOTTE VOLLEY
+    - id: '0264658'
+      name: C.L.A.P. CREST
+    - id: '0264648'
+      name: C.O.S. VOLLEY PONT DE L'ISERE
+    - id: '0268697'
+      name: JOYEUSE SPORTIVE DE ST-PAUL
+    - id: '0264643'
+      name: MONTELIMAR VOLLEY
+    - id: '0267996'
+      name: PEYRINS VOLLEY-BALL
+    - id: '0264641'
+      name: SPORTS ET LOISIRS DE MARGES
+    - id: '0266502'
+      name: US CHEMINOTS PORTOIS
+    - id: '0264654'
+      name: VALENCE ACE
+    - id: '0268573'
+      name: VOLLEY-BALL ROMANAIS
+  - name: Haute-Loire
+    clubs:
+    - id: '0436834'
+      name: AUREC VOLLEY BALL
+    - id: '0434251'
+      name: VOLLEY INTERCOMMUNAL DU PLATEAU
+    - id: '0436835'
+      name: VOLLEY OLYMPIQUE DU PUY
+  - name: Haute-Savoie
+    clubs:
+    - id: '0745091'
+      name: ANNECY VOLLEY BALL
+    - id: '0744930'
+      name: ANNEMASSE VOLLEY 74
+    - id: '0740009'
+      name: AS DU COLLEGE JEAN-JACQUES GALLAY
+    - id: '0740008'
+      name: EVIAN VOLLEY-BALL
+    - id: '0749317'
+      name: LES FOUS DU VOLLEY
+    - id: '0745505'
+      name: PASSY-SALLANCHES VOLLEY
+    - id: '0749458'
+      name: THONES ARAVIS VOLLEY-BALL
+    - id: '0745991'
+      name: THONON VOLLEY-BALL
+    - id: '0749316'
+      name: VOLLEY PAYS ROCHOIS BONNEVILLE
+    - id: '0740004'
+      name: VOLLEY VAL DES USSES
+    - id: '0749342'
+      name: VOLLEY VALLEE VERTE
+    - id: '0745708'
+      name: VOLLEY-BALL DE L'ARVE
+  - name: Isère
+    clubs:
+    - id: '0384651'
+      name: AMICALE LAIQUE ECHIROLLES V.B.
+    - id: '0382203'
+      name: CA VOLLEY BALL JALIOROMAIN
+    - id: '0380040'
+      name: CROLLES VOLLEY JEUNES
+    - id: '0384638'
+      name: CS BOURGOIN JALLIEU
+    - id: '0384796'
+      name: ENT SP ST MARTIN D HERES
+    - id: '0386331'
+      name: ENT SPORT MEYLAN LA TRONCHE
+    - id: '0385507'
+      name: FONTAINE VOLLEY
+    - id: '0382201'
+      name: GRENOBLE V.UNIVERSITE CLUB
+    - id: '0382205'
+      name: PAYS VOIRONNAIS VOLLEY - PVV
+    - id: '0380045'
+      name: TOUVET VOLLEY-BALL
+    - id: '0388899'
+      name: UN.SP.VALLEE DE LA GRESSE
+    - id: '0387013'
+      name: UNION AS. SEYSSINOISE V.B.
+    - id: '0385990'
+      name: US ST EGREVOISE
+    - id: '0380027'
+      name: VOLLEY LA TOUR DU PIN
+    - id: '0380007'
+      name: VOLLEY-BALL CLUB APPRIEU
+  - name: Loire
+    clubs:
+    - id: '0422028'
+      name: AS COLLEGE BOIS DE LA RIVE
+    - id: '0422029'
+      name: AS COLLEGE FRANCOIS TRUFFAUT
+    - id: '0420021'
+      name: AS COLLEGE JEAN MOULIN DE MARCIGNY
+    - id: '0420013'
+      name: AS COLLEGE JULES FERRY
+    - id: '0422027'
+      name: AS COLLEGE LES CHAMPS
+    - id: '0420027'
+      name: AS COLLEGE LYCEE ST PAUL
+    - id: '0429219'
+      name: ASSOCIATION FOREZIENNE DE VB
+    - id: '0426457'
+      name: C.O. SMASHEURS MONTBRISON V.B.
+    - id: '0429687'
+      name: CLUB ATHLETIQUE DE ST ETIENNE
+    - id: '0420009'
+      name: COLLEGE GAMBETTA
+    - id: '0420015'
+      name: ENTENTE FOREZIENNE VOLLEY-BALL
+    - id: '0426516'
+      name: ENTENTE ST-CHAMOND VOLLEY
+    - id: '0428428'
+      name: EPI DE GRAMMOND
+    - id: '0424347'
+      name: FIRMINY VOLLEY-BALL
+    - id: '0427366'
+      name: L'ETENDARD DE LA TALAUDIERE
+    - id: '0426381'
+      name: OLYM FOREZIEN ST CYPRIEN
+    - id: '0420026'
+      name: ROANNE RIORGES VOLLEY-BALL
+    - id: '0420023'
+      name: SAINT-JEAN VOLLEY-BALL
+    - id: '0429121'
+      name: V.B.C. RIPAGERIEN
+    - id: '0428393'
+      name: VB POUILLY SAINT-NIZIER
+    - id: '0420018'
+      name: VOLLEY ATHLETIQUE CLUB MABLY
+    - id: '0429072'
+      name: VOLLEY BALL VILLARS
+    - id: '0428262'
+      name: VOLLEY-BALL DE VILLEREST
+  - name: Puy-de-Dôme
+    clubs:
+    - id: '0634252'
+      name: AL DE CEBAZAT FJEP
+    - id: '0634251'
+      name: AMICALE LAIQUE DE PARENT
+    - id: '0639238'
+      name: CEBAZAT VOLLEY-BALL
+    - id: '0634237'
+      name: CLUB JEUNE JEAN VILAR
+    - id: '0634293'
+      name: RIOM VOLLEY-BALL
+    - id: '0635997'
+      name: STADE CLERMONTOIS
+    - id: '0634259'
+      name: UNION SPORTIVE GERVAISIENNE
+    - id: '0637595'
+      name: UNION SPORTIVE ISSOIRIENNE VOLLEY-BALL
+    - id: '0634234'
+      name: US ST GEORGES ANCIZES
+    - id: '0634740'
+      name: VOLLEY BALL CLUB CHAMALIERES
+  - name: Rhône Métropole de Lyon
+    clubs:
+    - id: '0699635'
+      name: A.S.V.E.L.
+    - id: '0694458'
+      name: AMICALE LAIQUE ST PRIEST
+    - id: '0696380'
+      name: AS CALUIRE ET CUIRE
+    - id: '0690002'
+      name: AS COLLEGE CHRISTIANE BERNARDIN
+    - id: '0690032'
+      name: AS COLLEGE LE PETIT PONT
+    - id: '0690006'
+      name: AS COLLEGE MAURICE UTRILLO
+    - id: '0690041'
+      name: AS FENELON - LA TRINITE
+    - id: '0690037'
+      name: AS VOLLEY DU GARON
+    - id: '0690039'
+      name: ASPERLY
+    - id: '0691865'
+      name: ASS SPORTIVE DARDILLOISE
+    - id: '0699603'
+      name: ASUL LYON VOLLEY BALL
+    - id: '0699733'
+      name: CISGO VBALL CLUB INTERCO. ST GENIS-LAVAL/OULLINS
+    - id: '0690033'
+      name: CLUB OMNISPORTS DE SAINT-FONS
+    - id: '0693938'
+      name: CLUB RHODIA VAISE
+    - id: '0698752'
+      name: CLUB SPORTIF DE DECINES
+    - id: '0695660'
+      name: ENTENTE SPORTIVE ST MAURICE
+    - id: '0695191'
+      name: ENTENTE V.B.C. RILLIEUX
+    - id: '0698439'
+      name: FIDESIENNE VOLLEY BALL
+    - id: '0690047'
+      name: OLYMPIC SPORT DES SOURDS DE VILLEURBANNE
+    - id: '0690045'
+      name: ONLY BEACH
+    - id: '0698769'
+      name: PAT. LAIQUE VILLETTE PAUL BERT
+    - id: '0693493'
+      name: PATRIOTE ENTRAIN DE SAINT DENIS (LYON PESD)
+    - id: '0697746'
+      name: PATRO. LAIQUE CRAPONNE
+    - id: '0699855'
+      name: SAIN BEL VOLLEY
+    - id: '0699443'
+      name: U.O. DEMI-LUNOISE ZACHARIE'SB
+    - id: '0698293'
+      name: U.S. MEYZIEU VOLLEY-BALL
+    - id: '0696210'
+      name: UNION SPORTIVE AZERGUOISE
+    - id: '0690038'
+      name: VAHL
+    - id: '0698828'
+      name: VBC FRANCHEVILLE OUEST LYONNAIS
+    - id: '0690004'
+      name: VBLM 5 (VOLLEY - BAD - LYON METROPOLE 5)
+    - id: '0690007'
+      name: VENISSIEUX VOLLEY-BALL
+    - id: '0695668'
+      name: VOLLEY BRON @ LYON LUMIERE
+    - id: '0690008'
+      name: VOLLEY CLUB BELLEVILLE BEAUJOLAIS
+    - id: '0690044'
+      name: VOLLEY VAL DE SAONE
+    - id: '0695743'
+      name: VOLLEY-BALL PAYS VIENNOIS
+    - id: '0693332'
+      name: VOLLEY-BALL VILLEFRANCHE BEAUJOLAIS
+  - name: Savoie
+    clubs:
+    - id: '0738286'
+      name: AIX LES BAINS V.B.
+    - id: '0735001'
+      name: AMICALE LAIQUE CHAMBERY V.B.
+    - id: '0730003'
+      name: COGNIN VOLLEY-BALL
+    - id: '0739029'
+      name: EN. LAIQUE ALBERTVILLE UGINE
+- name: BOURGOGNE-FRANCHE-COMTE
+  comites:
+  - name: Côte-d'Or
+    clubs:
+    - id: '0210031'
+      name: AS LYCEE STEPHEN LIEGEARD
+    - id: '0213827'
+      name: ASPTT DIJON
+    - id: '0210008'
+      name: BEACH SPORT DIJON
+    - id: '0210005'
+      name: CHATILLON/SEINE V.B.
+    - id: '0218790'
+      name: CHEVIGNY LOISIRS ET SPORTS
+    - id: '0218956'
+      name: CLUB SPOR. FONTAINE LES DIJON
+    - id: '0219695'
+      name: DIJON TALANT VOLLEY-BALL
+    - id: '0210016'
+      name: LYCEE INTERNATIONAL CHARLES DE GAULLE
+    - id: '0210018'
+      name: VOLLEY BALL AUXONNAIS
+    - id: '0218794'
+      name: VOLLEY BEAUNE
+    - id: '0216180'
+      name: VOLLEY CLUB CHENOVE
+    - id: '0210019'
+      name: VOLLEY CLUB VINGEANNE
+    - id: '0210030'
+      name: VOLLEY LOISIRS 21
+  - name: Doubs
+    clubs:
+    - id: '0255798'
+      name: A.S. VOLTAIRE
+    - id: '0256450'
+      name: AS AMICALE LAIQUE MORTEAU
+    - id: '0255807'
+      name: ASPTT BESANCON
+    - id: '0255795'
+      name: BESANCON VOLLEY-BALL
+    - id: '0259293'
+      name: ENTENTE VOL.BEAUCOURT/SOCHAUX
+    - id: '0259435'
+      name: VOLLEY AUDINCOURT CLUB
+    - id: '0255808'
+      name: VOLLEY CLUB BAVANS
+    - id: '0255803'
+      name: VOLLEY SAINT VITOIS
+  - name: Haute-Saône
+    clubs:
+    - id: '0706191'
+      name: AVANT-GARDE MUNICIP VESOUL
+    - id: '0700000'
+      name: VOLLEY BALL HERICOURT - VBH
+  - name: Jura
+    clubs:
+    - id: '0399352'
+      name: AMICALE LAIQUE LEDONIENNE
+    - id: '0399359'
+      name: AS LYCEE VICTOR CONSIDERANT
+    - id: '0399351'
+      name: MJC DOLE
+    - id: '0399353'
+      name: PAYS DE SALINS VOLLEY-BALL
+    - id: '0399356'
+      name: VOLLEY CLUB TAVAUX
+  - name: Saône-et-Loire
+    clubs:
+    - id: '0710036'
+      name: AMICALE SPORTIVE PARRIAT MONTCEAU
+    - id: '0710033'
+      name: AS COLLEGE DAVID NIEPCE
+    - id: '0710031'
+      name: AS LYCEE GABRIEL VOISIN
+    - id: '0710026'
+      name: BUXY VOLLEY TEAM
+    - id: '0710024'
+      name: COLLEGE PRIVE NOTRE DAME OZANAM
+    - id: '0716088'
+      name: CREUSOT VOLLEY-BALL
+    - id: '0710040'
+      name: ETOILE SPORTIVE SCOLAIRE MONTCELIENNE
+    - id: '0717441'
+      name: LA VAILLANTE AUTUN
+    - id: '0714025'
+      name: LYCEE PRIVE NOTRE DAME OZANAM
+    - id: '0717763'
+      name: VB SENNECEY LE GRAND CANTON
+    - id: '0714076'
+      name: VBC CHALON SUR SAONE
+    - id: '0714053'
+      name: VOLLEY CLUB MACONNAIS
+  - name: Territoire-de-Belfort
+    clubs:
+    - id: '0906468'
+      name: ASM BELFORT VOLLEY-BALL
+    - id: '0906319'
+      name: GIROMAGNY VOLLEY-BALL
+  - name: Yonne
+    clubs:
+    - id: '0890030'
+      name: AS LYCEE LOUIS DAVIER
+    - id: '0898444'
+      name: SENS VOLLEY 89
+    - id: '0890015'
+      name: UNION SPORTIVE DE JOIGNY VB
+    - id: '0890017'
+      name: UNION SPORTIVE TOUCYCOISE VB
+- name: BRETAGNE
+  comites:
+  - name: Côtes d'Armor
+    clubs:
+    - id: '0226352'
+      name: AMICALE LAIQUE DINAN
+    - id: '0223997'
+      name: ASPTT LANNION
+    - id: '0222381'
+      name: BAIE D'ARMOR VOLLEY BALL
+    - id: '0228400'
+      name: CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR
+    - id: '0228654'
+      name: CORLAY VOLLEY-BALL CLUB
+    - id: '0229276'
+      name: GUINGAMP VOLLEY-BALL
+    - id: '0229095'
+      name: LOUDEAC OLYMPIQUE SPORT CLUB
+    - id: '0224485'
+      name: PLANCOET VOLLEY-BALL
+    - id: '0229116'
+      name: VOLLEY CLUB DU LEFF
+  - name: Finistère
+    clubs:
+    - id: '0298878'
+      name: AS.SPORTIVE ST-MARTINOISE
+    - id: '0298912'
+      name: CONCARNEAU VOLLEY
+    - id: '0299601'
+      name: DOUARNENEZ VOLLEY BALL CLUB
+    - id: '0290001'
+      name: ELORN VOLLEYBALL
+    - id: '0293684'
+      name: ETOILE ST LAURENT
+    - id: '0299615'
+      name: HEOL SANTEC
+    - id: '0293606'
+      name: KLOAR-AVEN VB 29
+    - id: '0299370'
+      name: QUIMPER VOLLEY 29
+    - id: '0293600'
+      name: SAINT-RENAN IROISE VOLLEY
+  - name: Ille-et-Vilaine
+    clubs:
+    - id: '0351509'
+      name: AS COLLEGE LE BOCAGE
+    - id: '0351508'
+      name: AS COLLEGE SAINT JOSEPH PIPRIAC
+    - id: '0356181'
+      name: AS DE CHANTEPIE
+    - id: '0351481'
+      name: AS DE PLEUMELEUC
+    - id: '0351489'
+      name: ASSOCIATION SPORTIVE DE ROMILLE
+    - id: '0351427'
+      name: AVENIR CLUB LANGAN/LA CHAPELLE
+    - id: '0351857'
+      name: AVENIR MARPIRE CHAMPEAUX
+    - id: '0351443'
+      name: BROCELIANDE VOLLEY
+    - id: '0353652'
+      name: C.P.B. RENNES 35
+    - id: '0355945'
+      name: CLUB OLYMPIQUE GUIPELLOIS
+    - id: '0351453'
+      name: CLUB SPORTIF BETTONAIS
+    - id: '0351498'
+      name: CLUB SPORTIF DES SOURDS DE RENNES
+    - id: '0351496'
+      name: DINARD COTE D'EMERAUDE VOLLEY
+    - id: '0351428'
+      name: E.SP. CANTON DE PIPRIAC V.B.
+    - id: '0358885'
+      name: ENT.SP.CULT. MOULINS
+    - id: '0351432'
+      name: ENTENTE SENONAISE
+    - id: '0354331'
+      name: FOUGERES VOLLEY-BALL
+    - id: '0351476'
+      name: GEVEZE VOLLEY-BALL
+    - id: '0351454'
+      name: HAUTE VILAINE VOLLEY-BALL
+    - id: '0351474'
+      name: JANZE CORPS-NUDS VOLLEY-BALL
+    - id: '0356857'
+      name: JEANNE D ARC DE BRUZ
+    - id: '0352962'
+      name: JEANNE D ARC DE RENNES
+    - id: '0359633'
+      name: JEANNE D'ARC DE PLECHATEL
+    - id: '0351452'
+      name: LA GUERCHE VOLLEY
+    - id: '0351856'
+      name: LA TOUR D AUVERGNE RENNES
+    - id: '0351506'
+      name: LES BLEUETS PORTES DE BRETAGNE VB
+    - id: '0351447'
+      name: LOUVIGNE DE BAIS VOLLEY-BALL
+    - id: '0351493'
+      name: MAEN ROCH VOLLEY BALL
+    - id: '0351483'
+      name: MJC PACE
+    - id: '0358314'
+      name: MONTGERMONT VOLLEY-BALL CLUB
+    - id: '0357501'
+      name: OLYMPIQUE CLUB CESSONAIS
+    - id: '0351466'
+      name: ORGERBLON VOLLEY-BALL
+    - id: '0351505'
+      name: RENNES BEACH VOLLEY
+    - id: '0351417'
+      name: RENNES ETUDIANTS CLUB
+    - id: '0351478'
+      name: SAINT-MEDARD TORCE VOLLEY-BALL
+    - id: '0357411'
+      name: SPORTING CLUB DE LE RHEU
+    - id: '0351507'
+      name: STAOBIN VOLLEY-BALL
+    - id: '0359622'
+      name: THORIGNE-FOUILLARD VOLLEY-BALL
+    - id: '0351470'
+      name: UGS PLECHATEL BAIN DE BRETAGNE VOLLEY
+    - id: '0351501'
+      name: UGS VOLLEY BALL CESSON-CHANTEPIE-VERN
+    - id: '0356870'
+      name: UNION SPORTIVE ANTRAIN
+    - id: '0359710'
+      name: UNION SPORTIVE BAINAISE
+    - id: '0351491'
+      name: UNION SPORTIVE CHATEAUGIRON VOLLEY-BALL
+    - id: '0358590'
+      name: UNION SPORTIVE D'ACIGNE
+    - id: '0358906'
+      name: UNION SPORTIVE DE GUIPRY-MESSAC VOLLEY
+    - id: '0351469'
+      name: UNION SPORTIVE LAILLE
+    - id: '0358297'
+      name: UNION SPORTIVE LIFFREENNE
+    - id: '0358895'
+      name: UNION SPORTIVE NOYAL-CHATILLON (USC)
+    - id: '0358451'
+      name: UNION SPORTIVE VERN
+    - id: '0351423'
+      name: USTSD VOLLEY-BALL CLUB
+    - id: '0358732'
+      name: V. INDEPENDANT CLUB COMBOURG
+    - id: '0358283'
+      name: VB GUICHEN
+    - id: '0355169'
+      name: VOLLEY BALL CLUB MALOUIN
+    - id: '0357988'
+      name: VOLLEY BALL GREGORIEN
+    - id: '0351499'
+      name: VOLLEY CLUB CASTELBOURGEOIS
+    - id: '0351495'
+      name: VOLLEY CLUB DE LA CANE
+    - id: '0351490'
+      name: VOLLEY CLUB GOVENNAIS
+    - id: '0351503'
+      name: VOLLEY DOL LOISIR
+    - id: '0351502'
+      name: VOLLEY ENTENTE GUIPEL ACLC
+    - id: '0359009'
+      name: VOLLEY-BALL GUIGNEN
+  - name: Morbihan
+    clubs:
+    - id: '0560008'
+      name: AS SACRE COEUR VANNES
+    - id: '0564108'
+      name: BEACH VOLLEY QUIBERON
+    - id: '0568435'
+      name: CLUB OMNISPORTS DE PLUVIGNER
+    - id: '0567700'
+      name: LA GUIDELOISE
+    - id: '0564002'
+      name: LANESTER LES DEUX RIVIERES VOLLEY-BALL
+    - id: '0565019'
+      name: PATRONAGE LAIQUE LORIENT
+    - id: '0567745'
+      name: PAYS D'AURAY VOLLEY-BALL
+    - id: '0564103'
+      name: PLOEMEUR VOLLEY
+    - id: '0568453'
+      name: PONTIVY VOLLEY-BALL
+    - id: '0560000'
+      name: RHUYS VOLLEY BALL
+    - id: '0564104'
+      name: SAINT-AVE VOLLEY-BALL
+    - id: '0564106'
+      name: TAUPONT VOLLEY-BALL
+    - id: '0564003'
+      name: VANNES VOLLEY 56
+- name: CENTRE-VAL DE LOIRE
+  comites:
+  - name: Cher
+    clubs:
+    - id: '0188913'
+      name: BOURGES VOLLEY-BALL
+  - name: Eure-et-Loir
+    clubs:
+    - id: '0289678'
+      name: AMICALE D'EPERNON SECTION V.B
+    - id: '0280007'
+      name: AS COLLEGE JEAN RACINE
+    - id: '0283041'
+      name: AS NOGENTAISE DE VOLLEY-BALL
+    - id: '0284553'
+      name: C'CHARTRES VOLLEY
+    - id: '0286397'
+      name: CHATEAUDUN VOLLEY-BALL
+    - id: '0284185'
+      name: LUISANT ATHLETIC CLUB
+    - id: '0280006'
+      name: MIGNIERES VOLLEY
+    - id: '0280004'
+      name: ORGERES-EN-BEAUCE VOLLEY - OBV
+    - id: '0280005'
+      name: UNION SPORTIVE D'YEVRES
+    - id: '0280001'
+      name: VOLLEY LOISIRS DE BU
+  - name: Indre
+    clubs:
+    - id: '0368667'
+      name: ASPTT CHATEAUROUX SECTION VB
+  - name: Indre-et-Loire
+    clubs:
+    - id: '0376019'
+      name: ALERTE SPORTIVE MONTLOUIS
+    - id: '0370002'
+      name: ASSOCIATION SPORTIVE LUYNOISE
+    - id: '0370004'
+      name: AVENIR AMBOISE VOLLEY BALL
+    - id: '0370007'
+      name: COLLEGE LA BECHELLERIE
+    - id: '0374836'
+      name: ESVRES VOLLEY-BALL
+    - id: '0377244'
+      name: JOUE VOLLEY-BALL
+    - id: '0377980'
+      name: LOCHES VOLLEY-BALL
+    - id: '0374835'
+      name: MONTS VOLLEY-BALL
+    - id: '0377979'
+      name: REVEIL SPORTIF DE SAINT-CYR
+    - id: '0374833'
+      name: SAINT AVERTIN SPORTS
+    - id: '0374861'
+      name: TOURS VOLLEY-BALL
+    - id: '0370005'
+      name: UGS CHAMBRAY-ESVRES VOLLEY-BALL
+    - id: '0377620'
+      name: UNION SPORTIVE CHAMBRAY LES TOURS
+    - id: '0370006'
+      name: UNION VOLLEY-BALL TOURAINE
+  - name: Loir-et-Cher
+    clubs:
+    - id: '0413192'
+      name: AS AMICALE JEUNESSE BLESOISE
+    - id: '0410002'
+      name: AS CONTRES OISLY CHOUSSY COUDDES
+    - id: '0410001'
+      name: PARA VOLLEY MUIDES
+    - id: '0413486'
+      name: UNION SP VENDOMOISE
+  - name: Loiret
+    clubs:
+    - id: '0459634'
+      name: ALERTE SAINT-JEAN
+    - id: '0453791'
+      name: AS COLLEGE JEAN DUNOIS
+    - id: '0458600'
+      name: AS.CASTELNEUVIENNE V.B.
+    - id: '0453780'
+      name: ASPTT ORLEANS
+    - id: '0456420'
+      name: CERCLE JULES FERRY FLEURY
+    - id: '0454144'
+      name: ETUDIANT CLUB ORLEANAIS
+    - id: '0458265'
+      name: GIEN VOLLEY
+    - id: '0455556'
+      name: NEUVILLE SPORTS
+    - id: '0458478'
+      name: SMOC ST-JEAN DE BRAYE
+    - id: '0456183'
+      name: SULLY VOLLEY CSMS
+    - id: '0458614'
+      name: U.S.M. ST-DENIS EN VAL
+    - id: '0456398'
+      name: U.S.ORLEANS VOLLEY-BALL
+    - id: '0459193'
+      name: US ST-CYR EN VAL SEC.VB
+    - id: '0453785'
+      name: USM MONTARGIS V.B.
+    - id: '0453789'
+      name: VOLLEY BEAUNE CLUB
+    - id: '0459105'
+      name: VOLLEY CLUB DE DONNERY
+- name: CORSE
+  comites:
+  - name: Corse
+    clubs:
+    - id: 02A5817
+      name: AS VOLLEY-BALL PORTO-VECCHIO
+    - id: 02A5814
+      name: BEACH LAVA VOLLEY BALL
+    - id: 02B5361
+      name: CLUB OMNISPORTS DE COSTA VERDE
+    - id: 02A5809
+      name: COLLEGE DE BALEONE
+    - id: 02A5803
+      name: GFCA VOLLEY-BALL
+    - id: 02B7547
+      name: INTER-CORTENAIS VOLLEY-BALL
+    - id: 02B0000
+      name: L'AMICALE DU VOLLEY BALL
+    - id: 02B5360
+      name: PASSION VOLLEY BALAGNE
+    - id: 02A5818
+      name: PAYS AJACCIEN SPORT SANTE
+    - id: 02A5812
+      name: RIVE SUD VOLLEY-BALL
+    - id: 02A5819
+      name: TEAM BEACH VOLLEY
+    - id: 02B5352
+      name: VOLLEY-BALL BASTIAIS
+    - id: 02A5816
+      name: VOLLEY-BALL SANTA LUCIA
+- name: GRAND EST
+  comites:
+  - name: Aube
+    clubs:
+    - id: '0102303'
+      name: PATRONAGE LAIQUE 010 V.B.
+  - name: Bas-Rhin
+    clubs:
+    - id: '0675289'
+      name: A.S. VALLEE DE LA SAUER
+    - id: '0671562'
+      name: AS COLLEGE BUGATTI
+    - id: '0678569'
+      name: AS RESIDENTS AMIS DU NORD
+    - id: '0676390'
+      name: ASC HAUSBERGEN
+    - id: '0674390'
+      name: CER.SPORT.TRICOLORE SAVERNE
+    - id: '0671561'
+      name: IMANA VOLLEY
+    - id: '0670000'
+      name: L'ENVOLLEY DU PHENIX
+    - id: '0676395'
+      name: LA SOUFFEL VOLLEY-BALL
+    - id: '0679843'
+      name: MOLSHEIM OLYMPIQUE CLUB
+    - id: '0674389'
+      name: SP.LOISIRS CONSTANTIA
+    - id: '0673909'
+      name: SPORT CLUB SELESTAT V.B.
+    - id: '0672660'
+      name: STE GYMNASTIQUE ALSATIA NEUHOF
+    - id: '0673505'
+      name: STE GYMNASTIQUE D ERSTEIN
+    - id: '0672463'
+      name: STE GYMNASTIQUE FRATERNELLE
+    - id: '0671550'
+      name: STE GYMNASTIQUE LA WANTZENAU
+    - id: '0674157'
+      name: STRASBOURG UNIVERSITE CLUB
+    - id: '0671551'
+      name: US SCHWEIGHOUSE SUR MODER
+    - id: '0671553'
+      name: VOLLEY CLUB WISSEMBOURG
+    - id: '0678570'
+      name: VOLLEY DU KOCHERSBERG
+    - id: '0671552'
+      name: VOLLEY-BALL CLUB DE MUNDOLSHEIM
+    - id: '0671560'
+      name: VOLLEY-BALL CLUB HAGUENAU
+    - id: '0678235'
+      name: VOLLEY-BALL CLUB HERRLISHEIM
+    - id: '0675406'
+      name: VOLLEY-BALL CLUB STRASBOURG VBCS
+    - id: '0678875'
+      name: VOLLEY-BALL OSTWALD
+  - name: Haut-Rhin
+    clubs:
+    - id: '0683626'
+      name: ALTKIRCH VOLLEY-BALL
+    - id: '0686625'
+      name: AS SP ENTREMONT RIXHEIM
+    - id: '0686678'
+      name: AS SP ILLZACH MODENHEIM
+    - id: '0687972'
+      name: AS ST LEGER GUEBWILLER
+    - id: '0686140'
+      name: CENTRE DES LOISIRS D'OTTMARSHEIM
+    - id: '0683685'
+      name: CLUB VOLLEY RIBEAUVILLE
+    - id: '0684661'
+      name: COLMARIENNE VOLLEY
+    - id: '0687967'
+      name: CS ST-ULRICH MORSCHWILLER
+    - id: '0687260'
+      name: MDPA RUELISHEIM
+    - id: '0689296'
+      name: RIEDISHEIM VOLLEY-BALL
+    - id: '0685479'
+      name: UNION SPORTIVE MULHOUSE VOLLEY
+    - id: '0688238'
+      name: V.B. CLUB DE SIERENTZ
+    - id: '0683682'
+      name: VBC DU VAL DE MUNSTER
+    - id: '0686394'
+      name: VBC KINGERSHEIM
+    - id: '0689312'
+      name: VOLLEY BIESHEIM
+    - id: '0687904'
+      name: VOLLEY CLUB VIEUX THANN
+    - id: '0686392'
+      name: VOLLEY MULHOUSE ALSACE
+    - id: '0687706'
+      name: VOLLEY-BALL CLUB D'ENSISHEIM
+    - id: '0683731'
+      name: VOLLEY-BALL CLUB DU RHIN
+    - id: '0683676'
+      name: VOLLEY-BALL CLUB HIRSINGUE
+    - id: '0688103'
+      name: VOLLEY-BALL PFASTATT
+    - id: '0687088'
+      name: WITTELSHEIM VOLLEY-BALL
+  - name: Haute-Marne
+    clubs:
+    - id: '0520010'
+      name: AS COLLEGE CRESSOT DE JOINVILLE
+    - id: '0520000'
+      name: BEACH VOLLEY TEAM 52
+    - id: '0523906'
+      name: CHAUMONT VOLLEY-BALL 52
+    - id: '0524003'
+      name: CLUB OLYMPIQUE SAINT-DIZIER VOLLEY-BALL
+  - name: Marne et Ardennes
+    clubs:
+    - id: '0510016'
+      name: ASSOCIATION LES VOLLEYEURS MENGEOTS
+    - id: '0515956'
+      name: RACING CLUB EPERNAY V.B.
+    - id: '0510012'
+      name: REIMS VOLLEY 51
+    - id: '084070'
+      name: RETHEL CLUB VOLLEY-BALL
+    - id: '0510015'
+      name: TINQUEUX VOLLEY-BALL
+    - id: '084069'
+      name: VOLLEY CLUB SEDANAIS
+  - name: Meurthe-et-Moselle
+    clubs:
+    - id: '0549584'
+      name: AMICALE DU PERSONNEL DU GRAND NANCY
+    - id: '0542777'
+      name: AS COLLEGE CHEPFER
+    - id: '0542789'
+      name: AS LAXOU VOLLEY-BALL
+    - id: '0542791'
+      name: AS. LOISIRS ET RENCONTRES VOLLEY
+    - id: '0548881'
+      name: AS.SP.CULT.ENT.EQUI. NANCY
+    - id: '0542772'
+      name: ASSOCIATION SPORTIVE FLAVIGNY
+    - id: '0542799'
+      name: BAM VOLLEYBALL
+    - id: '0542787'
+      name: C. GEORGES BRASSENS VOLLEY-BALL
+    - id: '0542797'
+      name: CERCLE DES VOLLEYEURS NANCEIENS
+    - id: '0545068'
+      name: CO VILLERS LES NANCY
+    - id: '0548592'
+      name: FOUG VOLLEY BALL CLUB
+    - id: '0542783'
+      name: GRAND NANCY VOLLEY-BALL
+    - id: '0542765'
+      name: LUNEVILLE VOLLEY-BALL
+    - id: '0542788'
+      name: M.J.C. SANT-NICOLAS DE PORT
+    - id: '0542800'
+      name: MEURTHE ET MOSELLE VOLLEY-BALL
+    - id: '0545520'
+      name: OMNISPORTS FROUARD POMPEY
+    - id: '0542798'
+      name: TOMBLAINE VOLLEY-BALL
+    - id: '0548596'
+      name: UNION SPORTIVE BRIOTINE
+    - id: '0540000'
+      name: UNION SPORTIVE DU BASSIN DE LONGWY (U.S.B.L) DE VB
+    - id: '0544386'
+      name: UNION SPORTIVE DU JARNISY
+    - id: '0548759'
+      name: UNION SPORTIVE VALCOURT
+    - id: '0543620'
+      name: VANDOEUVRE-NANCY VOLLEY-BALL
+    - id: '0548751'
+      name: VOLLEY BEACH-BALL PONT/MOUSSON
+    - id: '0548310'
+      name: VOLLEY-BALL SEICHANAIS
+  - name: Meuse
+    clubs:
+    - id: '0555983'
+      name: L'AN VOLLEY
+  - name: Moselle
+    clubs:
+    - id: '0574058'
+      name: AS COLLEGE RABELAIS METZ
+    - id: '0574316'
+      name: AS GONDREXANGE LANDANGE
+    - id: '0574050'
+      name: AS VOLLEY-BALL DE TRESSANGE
+    - id: '0574049'
+      name: AS VOLLEY-BALL SARREGUEMINES
+    - id: '0577529'
+      name: ASC MOULINS LES METZ
+    - id: '0579619'
+      name: ASVB YUTZ THIONVILLE
+    - id: '0574057'
+      name: BEACH VOLLEY ALGRANGE
+    - id: '0577057'
+      name: CO DE SARRALBE SECTION VB
+    - id: '0574993'
+      name: ENTENTE SPORTIVE D HAGONDANGE
+    - id: '0578216'
+      name: JEUNESSE SPORTIVE AUDUNOISE
+    - id: '0575650'
+      name: MAIZIERES ATHLETIC CLUB VOLLEY-BALL
+    - id: '0574055'
+      name: METZ ESPOIR VOLLEY
+    - id: '0576588'
+      name: METZ VOLLEY-BALL
+    - id: '0579612'
+      name: TERVILLE FLORANGE OLYMPIQUE
+    - id: '0574351'
+      name: US TOURNEBRIDE HAYANGE
+    - id: '0574034'
+      name: V.C. HETTANGE/GRANDE SOETRICH
+    - id: '0574056'
+      name: VOLLEY CLUB LOISIRS
+    - id: '0574045'
+      name: VOLLEY-BALL COURCELLOIS
+    - id: '0574382'
+      name: VOLLEY-CLUB CREUTZWALD
+    - id: '0574053'
+      name: VOLLEY-CLUB SARREBOURG
+  - name: Vosges
+    clubs:
+    - id: '0884751'
+      name: ASS SPORTIVE DE GERARDMER
+    - id: '0880000'
+      name: ASSOCIATION VOLLEY-CLUB D'IGNEY - A.V.I.
+    - id: '0883902'
+      name: CAM D'EPINAL
+    - id: '0887999'
+      name: ENTENTE RAMBUVETAISE VB
+    - id: '0885362'
+      name: EPINAL GOLBEY VOLLEY-BALL (EGVB)
+    - id: '0883725'
+      name: SAINT DIE DES VOSGES VOLLEY BALL
+    - id: '0888676'
+      name: VOLLEY CLUB BRUYEROIS
+    - id: '0883596'
+      name: VOLLEY CLUB CARPINIEN
+    - id: '0886034'
+      name: VOLLEY CLUB DE REMIREMONT
+    - id: '0888000'
+      name: VOLLEY LOISIRS DETENTE CHAVELOT
+    - id: '0889713'
+      name: VOLLEY-BALL AJOLAIS
+- name: GUADELOUPE
+  comites:
+  - name: Guadeloupe
+    clubs:
+    - id: '09714510'
+      name: A.S.C. FUMEROLLES
+    - id: '09718076'
+      name: ARSENAL CLUB
+    - id: '09714497'
+      name: ASSOCIATION COLONIAL CLUB
+    - id: '09714514'
+      name: COMITE GUADELOUPE SPORT UNIVERSITAIRE VOLLEY
+    - id: '09719110'
+      name: COMITE MARIE-GALANTAIS V.B.
+    - id: '09714504'
+      name: ENTENTE SPORTIVE MOULIENNE
+    - id: '09717459'
+      name: ETOILE DE MORNE A L EAU
+    - id: '09714517'
+      name: KARUKERA BEACH VOLLEY
+    - id: '09714516'
+      name: L'ENVOLLEY
+    - id: '09714499'
+      name: RACIN'BEACH
+    - id: '09710000'
+      name: SQUALMORIN ACADEMY
+    - id: '09714515'
+      name: SWE RAIZET VOLLEYBALL
+    - id: '09717462'
+      name: UNION SPORTIVE DE GOYAVE
+    - id: '09714503'
+      name: VOLLEY-BALL LOISIRS GUADELOUPE
+- name: GUYANE
+  comites:
+  - name: Guyane
+    clubs:
+    - id: '09737394'
+      name: AS CULTURELLE ARC EN CIEL GUYANAIS VOLLEY-BALL
+    - id: '09735978'
+      name: AS CULTURELLE ET SPORTIVE TEAM SAINTE ROSE
+    - id: '09735979'
+      name: AS LA JOYEUSE DE MONTJOLY
+    - id: '09737864'
+      name: ASL LE SPORT GUYANAIS
+    - id: '09735980'
+      name: ASSOCIATION TENNIS CLUB DE SUZINI
+    - id: '09737865'
+      name: CERCLE SPORTIF V.B. MATOURY
+    - id: '09739247'
+      name: CL.OMNI.ST-LAURENT DU MARONI
+    - id: '09737393'
+      name: CLUB SPORTIF ET CULTUREL DE CAYENNE
+    - id: '09737870'
+      name: GELDAR DE KOUROU
+    - id: '09735977'
+      name: LES YBIS DES SAVANES VOLLEYBALL CLUB
+    - id: '09737389'
+      name: S.T.A.F. CLUB
+    - id: '09737857'
+      name: UN.SP.LITTERAIRE MONTJOLY
+- name: HAUTS-DE-FRANCE
+  comites:
+  - name: Aisne
+    clubs:
+    - id: '023703'
+      name: AGGLOMERATION SOISSONS VBC
+    - id: '023706'
+      name: AS COLLEGE MARIE DE LUXEMBOURG
+    - id: '022309'
+      name: AS COLLEGE MAX DUSSUCHAL
+    - id: '022310'
+      name: AS LYCEE PAUL CLAUDEL
+    - id: '025634'
+      name: CHATEAU THIERRY V.B.
+    - id: '028567'
+      name: F.L. ST QUENTIN VOLLEY-BALL
+    - id: '023697'
+      name: LAON VOLLEY BALL
+    - id: '020000'
+      name: MOY DE L'AISNE VOLLEY BALL
+    - id: '027343'
+      name: VILLERS COTTERETS VOLLEY-BALL
+    - id: '025847'
+      name: VOLLEY BALL CLUB LAFEROIS
+    - id: '029338'
+      name: VOLLEY CLUB CHAUNOIS
+    - id: '023705'
+      name: VOLLEY ITANCOURTOIS
+  - name: Nord
+    clubs:
+    - id: '0590045'
+      name: 59 ERS
+    - id: '0593656'
+      name: AL CAUDRY VOLLEY-BALL
+    - id: '0590025'
+      name: AMICALE CENTRE HELLEMMES VOLLEY-BALL
+    - id: '0590052'
+      name: AS COLLEGE JEAN MOULIN
+    - id: '0590055'
+      name: AS COLLEGE LAMARTINE
+    - id: '0590050'
+      name: AS COLLEGE PASCAL
+    - id: '0590051'
+      name: AS COLLEGE SAINT-JOSEPH
+    - id: '0590057'
+      name: AS COLLEGE ST JOSEPH LA SALLE
+    - id: '0590049'
+      name: AS COLLEGE THEODORE MONOD
+    - id: '0593506'
+      name: AS SPORT ET JOIE LILLE
+    - id: '0594597'
+      name: ASP VILLENEUVE D'ASCQ METROPOLE
+    - id: '0591764'
+      name: ASPTT LILLE
+    - id: '0590038'
+      name: ASSOCIATION AMANDINOISE DE VOLLEY-BALL
+    - id: '0590012'
+      name: ASSOCIATION SPORTIVE LEON BLUM
+    - id: '0594207'
+      name: C.O.S FACHES THUMESNIL V.B.
+    - id: '0590043'
+      name: CDJ VILLEREAU
+    - id: '0595600'
+      name: DOUAI VOLLEY-BALL
+    - id: '0599848'
+      name: DUNKERQUE GRAND LITTORAL V.B.
+    - id: '0590054'
+      name: GRAVELINES VOLLEY-BALL
+    - id: '0590041'
+      name: HALLUIN VOLLEY METROPOLE
+    - id: '0595383'
+      name: INTER CLUB TOURCOING
+    - id: '0594143'
+      name: LA MADELEINE VOLLEY-BALL ET VIE ACTIVE
+    - id: '0596433'
+      name: LEERS OMNISPORTS
+    - id: '0591896'
+      name: LILLE UNIVERSITE CLUB
+    - id: '0590013'
+      name: LOMME VOLLEY-BALL
+    - id: '0598344'
+      name: LOOS-HAUBOURDIN VOLLEY-BALL
+    - id: '0599844'
+      name: MOUVEMENT VOLLEY BALL
+    - id: '0597259'
+      name: OMNI SPORTS CHAPELLOIS
+    - id: '0590034'
+      name: OMNISPORTS CLUB HELESMOIS
+    - id: '0594600'
+      name: OMNISPORTS MUNICIPAL SEQUEDIN
+    - id: '0595959'
+      name: RM ASSOCIATION
+    - id: '0590026'
+      name: SECLINOISE VOLLEY-BALL
+    - id: '0590035'
+      name: SO TOURQUENNOISE STEL
+    - id: '0593336'
+      name: ST MICHEL SPORTS MARQUETTE
+    - id: '0590053'
+      name: STEENVOORDE VOLLEY BALL
+    - id: '0594680'
+      name: TOURCOING VOLLEY-BALL L.M.
+    - id: '0595407'
+      name: UNION SPORTIVE DE ST ANDRE
+    - id: '0598741'
+      name: V.C.JEAN MACE HAZEBROUCK
+    - id: '0590007'
+      name: VB.JEUMONT MAUBEUGE VAL/SAMBRE
+    - id: '0599512'
+      name: VC AMICALISTE D'AULNOY
+    - id: '0599522'
+      name: VC BELLAING/PORTE DU HAINAUT
+    - id: '0594399'
+      name: VC MICHELET HALLUIN
+    - id: '0595763'
+      name: VOLLEY BALL CLUB WATTIGNIES
+    - id: '0590018'
+      name: VOLLEY BALL LE QUESNOY
+    - id: '0590004'
+      name: VOLLEY BALL ORCHESIEN
+    - id: '0596135'
+      name: VOLLEY CLUB DE CAMBRAI
+    - id: '0590036'
+      name: VOLLEY CLUB DE VALENCIENNES
+    - id: '0590033'
+      name: VOLLEY CLUB LIEU SAINT-AMAND
+    - id: '0593916'
+      name: VOLLEY CLUB MARCQ BAROEUL
+    - id: '0597584'
+      name: VOLLEY CLUB MOUVALLOIS
+    - id: '0590021'
+      name: VOLLEY CLUB PETITE FORET
+    - id: '0595712'
+      name: VOLLEY CLUB SAINT POLOIS
+    - id: '0596137'
+      name: VOLLEY CLUB WERVICQUOIS
+    - id: '0590048'
+      name: VOLLEY-BALL CLUB ANZIN
+    - id: '0599142'
+      name: VOLLEY-BALL CLUB BAILLEULOIS
+    - id: '0599408'
+      name: VOLLEY-BALL CLUB CYSOING
+    - id: '0590024'
+      name: VOLLEY-BALL CLUB SARRASIN
+    - id: '0596435'
+      name: VOLLEY-BALL DE RONCQ
+    - id: '0590014'
+      name: VOLLEY-CLUB DE FEIGNIES
+    - id: '0598893'
+      name: WASQUEHAL VOLLEY BALL
+    - id: '0590056'
+      name: WEPPES VOLLEY-BALL
+  - name: Oise
+    clubs:
+    - id: '0607729'
+      name: BEAUVAIS OISE UC VOLLEY
+    - id: '0600000'
+      name: BRETEUIL FROISSY VOLLEY BALL
+    - id: '0608712'
+      name: COMPIEGNE VOLLEY
+    - id: '0607718'
+      name: ORRY-LA-VILLE, LA CHAPELLE EN SERVAL, CHANTILLY VB
+    - id: '0606679'
+      name: RIEUX-VILLERS SAINT-PAUL BRENOUILLE VB
+    - id: '0607048'
+      name: UN SPORTIVE RIBECOURT
+    - id: '0607714'
+      name: UNION SPORTIVE CREPYNOISE VOLLEY-BALL
+    - id: '0607720'
+      name: US PONT STE MAXENCE V BALL
+    - id: '0608622'
+      name: VBC DE MAIGNELAY
+    - id: '0606677'
+      name: VOLLEY LOISIRS CREVECOEUR
+    - id: '0606669'
+      name: VOLLEY-BALL RANTIGNY-LIANCOURT
+  - name: Pas de Calais
+    clubs:
+    - id: '0622039'
+      name: A.S. BERCKOISE DE VOLLEY-BALL
+    - id: '0622045'
+      name: AS COLLEGE JEAN JAURES DE CALAIS
+    - id: '0622020'
+      name: AS VOLLEY-BALL D'AGNY
+    - id: '0622950'
+      name: C G SAN MARTIN BOULOGNE
+    - id: '0622439'
+      name: ETOILE D OIGNIES
+    - id: '0628274'
+      name: ETOILE SPORTIVE ARQUES
+    - id: '0622023'
+      name: FLJEP LILLERS
+    - id: '0622126'
+      name: HARNES VOLLEY-BALL
+    - id: '0623923'
+      name: L'AUDOMAROISE ST OMER
+    - id: '0628128'
+      name: LOISIRS INTER SPORT ST PIERRE
+    - id: '0628859'
+      name: RACING CLUB D'ARRAS
+    - id: '0622022'
+      name: ST POL/TERNOISE SECTION VOLLEY
+    - id: '0623082'
+      name: STELLA EDU SP CALAIS
+    - id: '0622016'
+      name: TOUQUET A.C. VOLLEY-BALL AND BEACH
+    - id: '0622028'
+      name: VB PASSION NOYELLES SOUS LENS
+    - id: '0622042'
+      name: VOLLEY BEACH BERCKOIS
+    - id: '0628929'
+      name: VOLLEY CLUB HARNES
+    - id: '0628986'
+      name: VOLLEY CLUB LIEVIN
+    - id: '0622040'
+      name: VOLLEY-BALL HERSINOIS
+  - name: Somme
+    clubs:
+    - id: '0803771'
+      name: AMIENS METROPOLE VOLLEY
+    - id: '0803785'
+      name: AS COLLEGE JOLIOT CURIE
+    - id: '0803780'
+      name: AS COLLEGE SAINT-JEAN-BAPTISTE DE LA SALLE
+    - id: '0809189'
+      name: AS. 'LES JOYEUX VOLLEYEURS'
+    - id: '0804244'
+      name: CERCLE SPORTIF ROYEN
+    - id: '0803781'
+      name: LONGUEAU AMIENS METROPOLE VOLLEY-BALL
+    - id: '0807047'
+      name: UNION SPORT RAINNEVILLE
+    - id: '0803770'
+      name: US CHEMINOTS AMIENS
+    - id: '0803783'
+      name: YOKIS
+- name: ILE-DE-FRANCE
+  comites:
+  - name: Essonne
+    clubs:
+    - id: '0910000'
+      name: AMICALE DES SPORTS ET LOISIRS DE JANVILLE LARDY
+    - id: '0912707'
+      name: ASSOCIATION SPORTS ET LOISIRS D'ORSAY
+    - id: '0917024'
+      name: ASSOCIATION VOLLEY-BALL DU VAL D'YERRES
+    - id: '0912770'
+      name: ASV - ARTS ET SPORTS A VILLEBON
+    - id: '0916837'
+      name: CLUB CHEVRY 2
+    - id: '0912702'
+      name: CLUB OMNISPORTS DE COURCOURONNES -SECTION VB
+    - id: '0919165'
+      name: CLUB OMNISPORTS DES ULIS
+    - id: '0917513'
+      name: CLUB SPORTIF MENNECY
+    - id: '0912706'
+      name: CS QUINCY SOUS SENART VOLLEY-BALL
+    - id: '0914785'
+      name: DRAVEIL VOLLEY BALL
+    - id: '0918042'
+      name: EN SP MONTGERONNAISE
+    - id: '0912764'
+      name: ENTENTE SPORTIVE BREUILLET
+    - id: '0914781'
+      name: ENTENTE SPORTIVE MASSY
+    - id: '0912705'
+      name: ENTENTE SPORTIVE REGION ARPAJONNAISE
+    - id: '0917023'
+      name: ENTENTE SPORTIVE YERROISE
+    - id: '0912704'
+      name: LIMOURS VOLLEY-BALL
+    - id: '0919440'
+      name: MORSANG VOLLEY
+    - id: '0912778'
+      name: PLESSIS VOLLEY
+    - id: '0912701'
+      name: PORTES DE L'ESSONNE VOLLEY-BALL
+    - id: '0912768'
+      name: POSTILLON OLYMPIQUE LONGJUMELLOIS
+    - id: '0912765'
+      name: SAINT-PIERRE VOLLEY-BALL
+    - id: '0919187'
+      name: SAINTE-GENEVIEVE SPORTS
+    - id: '0912710'
+      name: UGS DRAVEIL JUVISY ATHIS MONTGERON VB - DJAM VB
+    - id: '0917564'
+      name: UNION SPORTIVE PALAISEAU
+    - id: '0914792'
+      name: UNION SPORTIVE RIS ORANGIS
+    - id: '0916131'
+      name: UNION SPORTIVE WISSOUS VB
+    - id: '0912709'
+      name: US GRIGNY VOLLEY-BALL
+    - id: '0912772'
+      name: VOLLEY OLYMPIQUE JUVISY/ATHIS MONS
+    - id: '0919730'
+      name: VOLLEY-BALL LISSOIS
+  - name: Hauts-de-Seine
+    clubs:
+    - id: '0922431'
+      name: ACBB
+    - id: '0921676'
+      name: AMICALE VILLENEUVE LA GARENNE V.B.
+    - id: '0921673'
+      name: ANTONY VOLLEY
+    - id: '0920001'
+      name: AS COLLEGE MALRAUX
+    - id: '0927027'
+      name: AS SP BOURG LA REINE
+    - id: '0923959'
+      name: AS.SP.VOLTAIRE CHATENAY
+    - id: '0927953'
+      name: ASNIERES VOLLEY 92
+    - id: '0923757'
+      name: ASS SPORTIVE FONTENAYSIENNE
+    - id: '0920006'
+      name: BAGNEUX BEACH CLUB
+    - id: '0927924'
+      name: C S M CLAMART
+    - id: '0921690'
+      name: CLUB SPORTIF CLICHY VB 92
+    - id: '0926073'
+      name: COURBEVOIE SPORTS
+    - id: '0922483'
+      name: CSM PUTEAUX
+    - id: '0921669'
+      name: ENTENTE SPORTIVE DE NANTERRE
+    - id: '0921679'
+      name: FAISONS CA ENSEMBLE 92
+    - id: '0928528'
+      name: GARCHES VAUCRESSON VOLLEY-BALL
+    - id: '0920005'
+      name: ISLA BEACH VOLLEY
+    - id: '0925271'
+      name: ISSY LES MOULINEAUX V.B.
+    - id: '0928481'
+      name: LEVALLOIS SPORTING CLUB
+    - id: '0926620'
+      name: LSO COLOMBES
+    - id: '0923631'
+      name: MEUDON CHAVILLE SEVRES VOLLEY
+    - id: '0929372'
+      name: PLESSIS-ROBINSON VOLLEY-BALL
+    - id: '0924130'
+      name: RUEIL ATHLETIC CLUB
+    - id: '0921672'
+      name: SAINT-CLOUD PARIS SF
+    - id: '0922831'
+      name: SPORTING CLUB CHATILLONNAIS
+    - id: '0921678'
+      name: SURESNES VOLLEY-BALL CLUB
+    - id: '0920003'
+      name: UGSI VOLLEY SEINE OUEST - UGSI VSO
+    - id: '0925448'
+      name: USM MALAKOFF
+  - name: Paris
+    clubs:
+    - id: '0750003'
+      name: AS COLLEGE GEORGE SAND
+    - id: '0750005'
+      name: AS COLLEGE GEORGES BRAQUE
+    - id: '0750058'
+      name: AS COLLEGE JEAN MOULIN
+    - id: '0754953'
+      name: AS COLLEGE MOULIN DES PRES
+    - id: '0750006'
+      name: AS COLLEGE PIERRE ALVISET
+    - id: '0750010'
+      name: AS COLLEGE PIERRE MENDES FRANCE
+    - id: '0750034'
+      name: AS COLLEGE ST EXUPERY
+    - id: '0750002'
+      name: AS COLLEGE THOMAS MANN
+    - id: '0750009'
+      name: AS VIKING CLUB PARIS
+    - id: '0750057'
+      name: AS VOLLEY PARIS_ASVP
+    - id: '0758706'
+      name: AS. SP. CULT. DUNOIS
+    - id: '0750039'
+      name: CLUB POPULAIRE/SPORTIF 10EME
+    - id: '0757954'
+      name: PARIS AMICALE CAMOU
+    - id: '0750045'
+      name: PARIS BEACH VOLLEY
+    - id: '0758425'
+      name: PARIS VOLLEY CLUB
+    - id: '0757777'
+      name: PUC VOLLEY-BALL
+    - id: '0750001'
+      name: RACING CLUB DE FRANCE
+    - id: '0750050'
+      name: SAND SYSTEM ASSOCIATION
+    - id: '0756063'
+      name: SPORT CLUB UNIVERSITAIRE FCE
+    - id: '0750043'
+      name: SPORTING CLUB NORD PARISIEN
+    - id: '0758726'
+      name: SPORTING CLUB PARIS VOLLEY
+    - id: '0750054'
+      name: STADE PARISIEN DES SOURDS
+    - id: '0755123'
+      name: V.B. 14
+    - id: '0758480'
+      name: VOLLEY 6
+  - name: Seine St Denis
+    clubs:
+    - id: '0933972'
+      name: ALSACE DE BAGNOLET
+    - id: '0931360'
+      name: AMICALE BABYLONE VOLLEY-BALL
+    - id: '0931365'
+      name: AS COLLEGE IRENE ET FREDERIC JOLIOT CURIE
+    - id: '0937497'
+      name: ASSOCIATION SPORTIVE DE BONDY
+    - id: '0937510'
+      name: AVANT GARDE ST DENIS
+    - id: '0934829'
+      name: CLUB SPORTIF MUN EPINAY
+    - id: '0939167'
+      name: ETOILE CLUB SP. COURNEUVIEN
+    - id: '0937176'
+      name: JEANNE D ARC DE ROSNY
+    - id: '0938427'
+      name: NOISY LE GRAND VOLLEY-BALL
+    - id: '0931960'
+      name: PANTIN VOLLEY
+    - id: '0939157'
+      name: TREMBLAY ATHLETIQUE CLUB
+    - id: '0933876'
+      name: USM. GAGNY VOLLEY
+    - id: '0931359'
+      name: VILLEMOMBLE SPORTS SECTION V.B.
+    - id: '0931358'
+      name: VOLLEY-BALL CLUB DE GOURNAY
+  - name: Seine-et-Marne
+    clubs:
+    - id: '0773761'
+      name: ALLIANCE NORD 77 VB
+    - id: '0770057'
+      name: AS BALNEOLITAINE
+    - id: '0773762'
+      name: AS COLLEGE CAPUCINS
+    - id: '0770056'
+      name: AS DU LYCEE RENE DESCARTES
+    - id: '0773767'
+      name: BUSSY VOLLEY
+    - id: '0778853'
+      name: COMBS VOLLEY-BALL
+    - id: '0776776'
+      name: COULOMMIERS BRIE VOLLEY
+    - id: '0775819'
+      name: FS VAL D'EUROPE ESBLY COUPVRAY VB
+    - id: '0773769'
+      name: GREEN BEACH 77
+    - id: '0773775'
+      name: LA FERTE VOLLEY
+    - id: '0775820'
+      name: LAGNY VOLLEY
+    - id: '0775447'
+      name: MELUN VAL DE SEINE VOLLEY-BALL
+    - id: '0776584'
+      name: PONTAULT-COMBAULT V.B. CLUB
+    - id: '0777942'
+      name: SP CLUB BRIARD
+    - id: '0777889'
+      name: SPORTING CLUB GRETZ TOURNAN
+    - id: '0773754'
+      name: U.S. JEUNESSE MITRY V.B.
+    - id: '0779890'
+      name: US LOGNES VOLLEY-BALL
+    - id: '0776894'
+      name: VB TORCY MARNE LA VALLEE
+    - id: '0777831'
+      name: VC CHAMPS SUR MARNE
+    - id: '0776475'
+      name: VIE SPORTIVE OZOPHORICIENNE
+    - id: '0779924'
+      name: VOLLEY CLUB DE GRISY SUISNES
+    - id: '0770051'
+      name: VOLLEY-BALL LA ROCHETTE
+  - name: Val d'Oise
+    clubs:
+    - id: '0950019'
+      name: A.S. V.B. ENGHEIN-DEUIL
+    - id: '0955773'
+      name: AMICAL CS CORMEILLAIS
+    - id: '0957093'
+      name: ARGENTEUIL VOLLEY BALL 95
+    - id: '0957248'
+      name: AS DE ST OUEN L AUMONE
+    - id: '0950023'
+      name: AS VOLLEY BALL CERGY
+    - id: '0955698'
+      name: AS VOLLEY-BALL TAVERNY SAINT-LEU
+    - id: '0950036'
+      name: AS VOLLEYEURS DU PLESSIS BOUCHARD
+    - id: '0950033'
+      name: AS. VOLLEY OSNY PONTOISE
+    - id: '0959441'
+      name: ASSOCIATION SPORTIVE D'HERBLAY VOLLEY-BALL
+    - id: '0958142'
+      name: CLUB SPORTIF DE GONESSE
+    - id: '0950035'
+      name: COLLEGE A. DE ST EXUPERY ERMONT
+    - id: '0954172'
+      name: CSM EAUBONNE
+    - id: '0950027'
+      name: I.A.F.V.O.
+    - id: '0957900'
+      name: JEUNESSE SANNOIS ST-GRATIEN
+    - id: '0950002'
+      name: MACCABI DE SARCELLES
+    - id: '0959233'
+      name: MONTIGNY VOLLEY 95
+    - id: '0950038'
+      name: MONTMORENCY VOLLEY BALL
+    - id: '0950001'
+      name: PUISEUX EN FRANCE VOLLEY-BALL
+    - id: '0954794'
+      name: SOCIETE VB FRANCONVILLE
+    - id: '0950037'
+      name: US MONTSOULT-BAILLET-MAFFLIERS
+    - id: '0957908'
+      name: V.B. CLUB ERMONT
+    - id: '0959464'
+      name: VAILLANTE OMNISPORT ST-BRICE
+  - name: Val de Marne
+    clubs:
+    - id: '0941128'
+      name: AS COLLEGE GUY MOQUET
+    - id: '0948279'
+      name: AS ELAN CHEVILLY-LARUE
+    - id: '0946822'
+      name: ASA MAISONS ALFORT
+    - id: '0947039'
+      name: ASS AMICALE SPORTIVE FRESNES
+    - id: '0941121'
+      name: ASSOCIATION SAINT-MAURICE DU PERREUX
+    - id: '0949368'
+      name: CHOISY LE ROI VOLLEY-BALL
+    - id: '0944089'
+      name: CLUB ESPACE SPORTIF DE SUCY
+    - id: '0943861'
+      name: CNM CHARENTON
+    - id: '0941117'
+      name: ENTENTE SPORTIVE CAUDACIENNE
+    - id: '0941104'
+      name: ENTENTE SPORTIVE DE VILLIERS
+    - id: '0945694'
+      name: ENTENTE SPORTIVE VITRY
+    - id: '0941125'
+      name: ETOILE SPORTIVE DES SOURDS DE VITRY
+    - id: '0941129'
+      name: GENTILLY VOLLEY CLUB
+    - id: '0941105'
+      name: LIMEIL-BREVANNES VOLLEY-BALL
+    - id: '0945131'
+      name: RED STAR CLUB CHAMPIGNY
+    - id: '0947898'
+      name: U S DE CRETEIL
+    - id: '0940000'
+      name: UNION SPORTIVE ALFORTVILLAISE VOLLEY BALL
+    - id: '0948308'
+      name: UNION SPORTIVE DE VILLEJUIF
+    - id: '0948412'
+      name: US FONTENAYSIENNE
+    - id: '0941410'
+      name: VIE AU GRAND AIR DE ST MAUR
+    - id: '0946784'
+      name: VINCENNES VOLLEY CLUB
+    - id: '0943988'
+      name: VOLLEY-CLUB NOGENTAIS
+  - name: Yvelines
+    clubs:
+    - id: '0780020'
+      name: A.S. DE ROSNY-SUR-SEINE VOLLEY-BALL
+    - id: '0784696'
+      name: AS VOLLEY-BALL VELIZY
+    - id: '0788680'
+      name: AS. SP DE SARTROUVILLE
+    - id: '0789084'
+      name: AS. SP. MONTIGNY LE BRETONNEUX
+    - id: '0780015'
+      name: CELLOIS / CHESNAY VOLLEY-BALL
+    - id: '0780045'
+      name: ENTENTE SPORTIVE DU PERRAY
+    - id: '0785333'
+      name: MARLY-LE-ROI VOLLEY-BALL
+    - id: '0788413'
+      name: POISSY VOLLEY
+    - id: '0780017'
+      name: UNION SPORTIVE CARRIERES SUR SEINE
+    - id: '0785464'
+      name: UNION SPORTIVE CONFLANS
+    - id: '0785462'
+      name: USM DE VIROFLAY
+    - id: '0780019'
+      name: VALLEE DE CHEVREUSE VOLLEY-BALL
+    - id: '0780006'
+      name: VERSAILLES VOLLEY BALL
+    - id: '0783185'
+      name: VESINET STADE ST-GERMANOIS VB
+    - id: '0788607'
+      name: VOLLEY-BALL BOIS D'ARCY
+    - id: '0780046'
+      name: VOLLEY-BALL MONTESSON CLUB
+    - id: '0786162'
+      name: VOLLEY-CLUB PLAISIR-VILLEPREUX
+    - id: '0789460'
+      name: WILL'SPORTS
+- name: ILES DU NORD
+  comites:
+  - name: Les Iles du Nord
+    clubs:
+    - id: '09780016'
+      name: JEUNE SPORTIF KARICULTUREL- COBRACED
+- name: LA REUNION
+  comites:
+  - name: La Réunion
+    clubs:
+    - id: '09749274'
+      name: A.S. VOLLEY SAINT-ANDRE
+    - id: '09749904'
+      name: AMICALE LAIQUE NARASSIGUIN BRAS PANON VB
+    - id: '09744928'
+      name: AS DU LYCEE SAINT-PAUL IV
+    - id: '09744929'
+      name: ASC SPORTIVE ECONOMIQUE SAINTE SUZANNE VB
+    - id: '09748688'
+      name: ASS TAMPON GECKO VOLLEY (TGV)
+    - id: '09749907'
+      name: ASSOCIATION DES VOLLEYEURS DE L'ENTRE DEUX
+    - id: '09749724'
+      name: ASSOCIATION PROMOVOLLEY
+    - id: '09744930'
+      name: CAT SIZE PEI
+    - id: '09744927'
+      name: LEU BEACHVOLLEY CLUB
+    - id: '09744920'
+      name: MOINEAU VOLLEY PEI
+    - id: '09748027'
+      name: RACING CLUB DE L'OUEST
+    - id: '09744924'
+      name: SAINT-LOUIS PHOENIX VOLLEY
+    - id: '09744902'
+      name: SAINTE MARIE VOLLEY BALL
+    - id: '09744926'
+      name: SALINE VOLLEY-BALL
+    - id: '09748020'
+      name: ST DENIS OLYMPIQUE V.B. REUNION
+    - id: '09744895'
+      name: U.S. DES AIGLES BLANCS DE ST PAUL VB
+    - id: '09744913'
+      name: VBC DE LA COTE OUEST
+    - id: '09744896'
+      name: VBC SAINT DENIS
+    - id: '09749906'
+      name: VOLLEY BALL CLUB DE PETITE ILE
+    - id: '09744910'
+      name: VOLLEY-BALL CLUB CHALOUPE
+    - id: '09744912'
+      name: VOLLEY-BALL CLUB PORTOIS
+    - id: '09748261'
+      name: VOLLEY-BALL CLUB ST-LEU
+    - id: '09749231'
+      name: VOLLEY-BALL DE ST PIERRE
+- name: Ligue
+  comites:
+  - name: Comite
+    clubs:
+    - id: Id
+      name: Name
+- name: MARTINIQUE
+  comites:
+  - name: Martinique
+    clubs:
+    - id: '09722535'
+      name: AIGLON DU LAMENTIN
+    - id: '09722543'
+      name: AS RACING CLUB DU MORNE DES ESSES
+    - id: '09722555'
+      name: BE FOR NOR KA
+    - id: '09722544'
+      name: EMPIRE VOLLEY BALL CLUB
+    - id: '09722828'
+      name: ESPOIR DE STE-LUCE
+    - id: '09722549'
+      name: F.E.P. MONESIE VOLLEY-BALL
+    - id: '09727670'
+      name: GOOD LUCK DE FORT DE FRANCE
+    - id: '09722871'
+      name: JEUNESSE SPORTIVE FRANCISCAINE
+    - id: '09722836'
+      name: L'ECLAIR CLUB VOLLEY-BALL
+    - id: '09722541'
+      name: MAIRIE SPORTIVE
+    - id: '09725554'
+      name: MARTINIQUE UNIVERSITE CLUB SECTION VB
+    - id: '09722869'
+      name: RACING CLUB ARLESIEN
+    - id: '09722536'
+      name: STAR BALL CLUB
+    - id: '09727217'
+      name: STE SPORT LE RAYON
+    - id: '09722553'
+      name: T'IMPULZ
+    - id: '09722552'
+      name: VOLLEY-BALL CLUB PILOTIN
+- name: MAYOTTE
+  comites:
+  - name: Mayotte
+    clubs:
+    - id: '09769908'
+      name: A.O.C. DES JEUNES DE OUANGANI
+    - id: '09765993'
+      name: ASSOCIATION SPORTOUS 97660
+    - id: '09765970'
+      name: GROUPEMENT SPORTIF L.A.R.E.E.C.
+    - id: '09769667'
+      name: LES 6 VOLLEYEURS CLUB CHICONI
+    - id: '09765989'
+      name: M'TSANGADOUA ASSOCIATION
+    - id: '09765959'
+      name: MBOUINI VOLLEY CLUB
+    - id: '09765978'
+      name: NORIWONANE_M'TSAPERE
+    - id: '09765980'
+      name: TCHANGA VOLLEY BALL CLUB
+    - id: '09765994'
+      name: TREVANI BEACH VOLLEY
+    - id: '09765955'
+      name: VOLLEY BALL CLUB DE KANI BE
+    - id: '09765956'
+      name: VOLLEY CLUB DE BARAKANI
+    - id: '09760000'
+      name: VOLLEY CLUB DE DEMBENI
+    - id: '09765962'
+      name: VOLLEY CLUB DE TSINGONI
+    - id: '09765979'
+      name: VOLLEY CLUB DES JEUNES DE MRONABEJA
+    - id: '09769499'
+      name: VOLLEY CLUB M'TSAPERE
+    - id: '09765958'
+      name: VOLLEY OLYMPIQUE DE SADA
+    - id: '09765988'
+      name: VOLLEY-BALL CLUB DE VAHIBE
+    - id: '09769637'
+      name: ZAMFI CLUB DE M'TZAMBORO
+- name: NORMANDIE
+  comites:
+  - name: Calvados
+    clubs:
+    - id: '0140009'
+      name: ALAS GANIL VOLLEY BALL
+    - id: '0140024'
+      name: AS DES SOURDS DE CAEN ET DU CALVADOS
+    - id: '0146853'
+      name: ASPTT DE CAEN
+    - id: '0140015'
+      name: ASSOCIATION SPORTIVE EPRON
+    - id: '0143274'
+      name: AVANT GARDE CAENNAISE
+    - id: '0144232'
+      name: AVANT GARDE DEAUVILLAISE
+    - id: '0149419'
+      name: CAEN VOLLEY-BALL
+    - id: '0146047'
+      name: CERCLE SPORTIF DE BAYEUX
+    - id: '0148994'
+      name: ELAN SPORTIF DE CARPIQUET DE VOLLEY
+    - id: '0148294'
+      name: LUC VOLLEY CLUB
+    - id: '0140004'
+      name: PONT L'EVEQUE VOLLEY-BALL
+    - id: '0149355'
+      name: V.B.C. ATHLETIQUE LEXOVIEN
+    - id: '0146341'
+      name: VOLLEY CLUB HEROUVILLE
+  - name: Eure
+    clubs:
+    - id: '0275069'
+      name: AM LAIQUE DE LA MADELEINE
+    - id: '0270020'
+      name: ARCHE VOLLEY-BALL
+    - id: '0270028'
+      name: AS COLLEGE CERVANTES
+    - id: '0270036'
+      name: AS COLLEGE D'AUBEVOYE
+    - id: '0270033'
+      name: AS COLLEGE DE GAILLON
+    - id: '0270039'
+      name: AS COLLEGE DE ROMILLY SUR ANDELLE
+    - id: '0270014'
+      name: AS COLLEGE FERDINAND BUISSON
+    - id: '0270035'
+      name: AS COLLEGE GEORGES POMPIDOU
+    - id: '0270023'
+      name: AS DU LYCEE LES FONTENELLES
+    - id: '0270038'
+      name: AS LYCEE ANDRE MALRAUX
+    - id: '0270002'
+      name: ASSOCIATION SPORTIVE DU LYCEE DE GAILLON
+    - id: '0270037'
+      name: BOURNEVILLE SAINTE CROIX VOLLEY-BALL
+    - id: '0270003'
+      name: CLUB ATHLETIQUE PONT AUDEMERIEN VOLLEY (CAPA)
+    - id: '0276685'
+      name: ENTENTE GISORSIENNE
+    - id: '0279428'
+      name: EVREUX VOLLEY-BALL
+    - id: '0279410'
+      name: GASNY OMNISPORTS 91
+    - id: '0270019'
+      name: LOUVIERS VOLLEY-BALL
+    - id: '0270034'
+      name: LYCEE JEAN-BAPTISTE DECRETOT
+    - id: '0279887'
+      name: NEUBOURG VOLLEY-BALL
+    - id: '0279614'
+      name: PACY SUR EURE VOLLEY BALL
+    - id: '0275585'
+      name: SPORTING CLUB DE BERNAY
+    - id: '0270011'
+      name: VOLLEY VERNON/ST MARCEL
+    - id: '0270004'
+      name: VOLLEY-BALL D'IVRY
+    - id: '0279735'
+      name: VOLLEY-BALL GAILLON AUBEVOYE
+  - name: Manche
+    clubs:
+    - id: '0503820'
+      name: AS HAINNEVILLAISE VOLLEY
+    - id: '0506092'
+      name: CLUB LOISIRS TOURLAVILLE
+    - id: '0508381'
+      name: PATRONAGE LAIQUE GRANVILLE VOLLEY-BALL
+    - id: '0504481'
+      name: SAINT-LO VOLLEY
+    - id: '0505985'
+      name: SPORTING CLUB COUTANCAIS
+    - id: '0503818'
+      name: VOLLEY-BALL DES GREVES
+  - name: Orne
+    clubs:
+    - id: '0619616'
+      name: ALENCON VOLLEY
+    - id: '0615755'
+      name: AS LYCEE JEAN GUEHENNO
+    - id: '0616179'
+      name: CLUB SPORTIF FERTE MACE
+    - id: '0618473'
+      name: PATRONAGE LAIQUE D'ARGENTAN
+    - id: '0615756'
+      name: US MORTAGNE VOLLEY-BALL
+    - id: '0616854'
+      name: VBC FLERIEN
+  - name: Seine-Maritime
+    clubs:
+    - id: '0761497'
+      name: AGGLO SUD VOLLEY-BALL 76
+    - id: '0761513'
+      name: AS COLLEGE GOUNOD
+    - id: '0761516'
+      name: AS COLLEGE JACQUES EMILE BLANCHE
+    - id: '0761515'
+      name: AS COLLEGE LE CEDRE
+    - id: '0761517'
+      name: AS LYCEE DE LA VALLEE DU CAILLY
+    - id: '0765200'
+      name: ASPTT ROUEN MSA VB
+    - id: '0761506'
+      name: BALEZ O VOLLEY
+    - id: '0768325'
+      name: CO REGION ELBEUVIENNE
+    - id: '0763551'
+      name: DIEPPE UNIVERSITE CLUB
+    - id: '0761509'
+      name: LE HAVRE ESTUAIRE VOLLEY-BALL
+    - id: '0761510'
+      name: LYCEE ANDRE MAUROIS
+    - id: '0761503'
+      name: MAROMME CANTELEU VOLLEY 76
+    - id: '0761487'
+      name: VB ISNEAUVILLE BOIS-GUILLAUME
+- name: NOUVELLE AQUITAINE
+  comites:
+  - name: Charente
+    clubs:
+    - id: '0165819'
+      name: AS TAMATOA
+    - id: '0165816'
+      name: COGNAC VOLLEY
+    - id: '0168474'
+      name: COSMIC VOLLEY
+    - id: '0168144'
+      name: ETOILE SPORTIVE DE CHAMPNIERS ANGOULEME
+    - id: '0166897'
+      name: RUELLE VOLLEY-BALL
+    - id: '0167885'
+      name: SPORTING CLUB BARBEZILIEN
+    - id: '0165917'
+      name: UNION ATHLETIQUE DE LA ROCHEFOUCAULD
+  - name: Charente-Maritime
+    clubs:
+    - id: '0170010'
+      name: AMICALE DE CORME ROYAL
+    - id: '0170008'
+      name: AS COLLEGE SAINT LOUIS
+    - id: '0177252'
+      name: CHATELAILLON-PLAGE VOLLEY-BALL
+    - id: '0170015'
+      name: COEUR DE SAINTONGE VOLLEY
+    - id: '0170002'
+      name: DOMPIERRE SUR MER VOLLEY-BALL
+    - id: '0177925'
+      name: LA ROCHELLE VOLLEY BALL
+    - id: '0170014'
+      name: MINIMES BEACH VOLLEY CLUB (MBVC)
+    - id: '0177053'
+      name: OLERON VOLLEY BALL
+    - id: '0178637'
+      name: PERIGNY VOLLEY-BALL
+    - id: '0174957'
+      name: RE BEACH CLUB
+    - id: '0175042'
+      name: ROYAN ATLANTIQUE VOLLEY-BALL
+    - id: '0176607'
+      name: SAINTES VOLLEY-BALL-SVB
+    - id: '0174953'
+      name: SPORT ATHLETIQUE ROCHEFORTAIS
+    - id: '0179322'
+      name: ST-JEAN VOLLEY-BALL
+    - id: '0170011'
+      name: UNION SPORTIVE AIGREFEUILLAISE VOLLEY-BALL
+    - id: '0170009'
+      name: VOLLEY-BALL ATLANTIQUE CLUB COTE DE BEAUTE
+  - name: Corrèze
+    clubs:
+    - id: '0198049'
+      name: C.A. BRIVE/CORREZE VOLLEY
+    - id: '0198765'
+      name: VOLLEY-BALL TULLE NAVES
+  - name: Creuse
+    clubs:
+    - id: '0230001'
+      name: ASSOCIATION AHUN CREUSE VOLLEY
+  - name: Deux-Sèvres
+    clubs:
+    - id: '0795543'
+      name: AS LYCEE AGRICOLE JACQUES BUJAULT
+    - id: '0795925'
+      name: NIORT VOLLEY BALL
+    - id: '0795533'
+      name: OLYMPIC MELLOIS
+    - id: '0797155'
+      name: UNION SPORTIVE THOUARSAISE
+    - id: '0797383'
+      name: VBC PARTHENAISIEN
+    - id: '0795538'
+      name: VOLLEY-BALL CLUB ECHIRE
+    - id: '0798259'
+      name: VOLLEY-BALL PEXINOIS NIORT
+    - id: '0795537'
+      name: VOLLEY-BALL ST MAIXENTAIS
+  - name: Dordogne
+    clubs:
+    - id: '0246303'
+      name: AS SP VB BERGERACOIS
+    - id: '0245511'
+      name: ASPTT PERIGUEUX
+    - id: '0240007'
+      name: NONTRON VOLLEY-BALL
+    - id: '0248059'
+      name: VOLLEY BALL SARLADAIS
+  - name: Gironde
+    clubs:
+    - id: '0330024'
+      name: A.S. SPATIALE AQUITAINE
+    - id: '0330038'
+      name: ARCA BEACH VOLLEY
+    - id: '0330034'
+      name: AS COLLEGE CASSIGNOL
+    - id: '0330031'
+      name: AS LACANAU SECTION VB
+    - id: '0330008'
+      name: AS MARTIGNAS
+    - id: '0337990'
+      name: AS PREP OLYMPIQUE DU MIDI
+    - id: '0336786'
+      name: AS ST MEDARD EN JALLES
+    - id: '0330023'
+      name: AS. V.B. NORD BASSIN
+    - id: '0337242'
+      name: ASS SPORT AMBARESIENNE
+    - id: '0337145'
+      name: ASSOCIATION SPORTIVE ILLACAISE VOLLEY-BALL
+    - id: '0338192'
+      name: ASSOCIATION SPORTIVE LIBOURNE
+    - id: '0336361'
+      name: AV GARDE J D ARC CAUDERAN
+    - id: '0330027'
+      name: AVIA CLUB VOLLEY-BALL
+    - id: '0330036'
+      name: BEACH ET VOLLEY AUDENGEOIS
+    - id: '0330015'
+      name: BLAYE VOLLEY-BALL
+    - id: '0330033'
+      name: BORDEAUX BEACH CHILLERS
+    - id: '0330028'
+      name: BORDEAUX MAYOTTE 101
+    - id: '0330000'
+      name: CLUB LIGUE NOUVELLE AQUITAINE DE VOLLEY-BALL
+    - id: '0338605'
+      name: CLUB MUNICIPAL FLOIRAC
+    - id: '0338871'
+      name: ENT. SPORTIVE BLANQUEFORTAISE
+    - id: '0330022'
+      name: ENTENTE SPORTIVE DE BRUGES
+    - id: '0338918'
+      name: EYSINES VOLLEY-BALL
+    - id: '0336884'
+      name: GRADIGNAN VOLLEY CLUB
+    - id: '0330014'
+      name: J.S.A. BORDEAUX
+    - id: '0330037'
+      name: L'EN'VOLLEY REOLAISE
+    - id: '0330009'
+      name: LA COCARDE
+    - id: '0330026'
+      name: PATRONAGE LAIQUE DE GRADIGNAN
+    - id: '0335197'
+      name: SPORT ATHLETIQUE MERIGNACAIS
+    - id: '0330029'
+      name: UGS BORDEAUX MERIGNAC VOLLEY
+    - id: '0330025'
+      name: UNION SALLES MIOS VOLLEY-BALL
+    - id: '0334980'
+      name: UNION SPORTIVE TALENCAISE
+    - id: '0338606'
+      name: VOLLEY BALL CLUB LE HAILLAN
+    - id: '0337991'
+      name: VOLLEY SUD BASSIN D'ARCACHON
+  - name: Haute-Vienne
+    clubs:
+    - id: '0878050'
+      name: LANDOUGE LOISIRS
+  - name: Landes
+    clubs:
+    - id: '0405957'
+      name: ADOUR VOLLEY
+    - id: '0406116'
+      name: BISCARROSSE OLYMPIQUE
+    - id: '0405959'
+      name: JEANNE ET SERGE ACADEMIE VOLLEY-BALL
+    - id: '0405960'
+      name: LES MORDUS DU SABLE
+    - id: '0405961'
+      name: ONDRES VOLLEY-BALL
+    - id: '0406172'
+      name: STADE MONTOIS
+    - id: '0406096'
+      name: UNION SPORTIVE DACQUOISE
+    - id: '0406707'
+      name: UNION SPORTIVE HAGETMAU
+    - id: '0408370'
+      name: US CARCEN-PONSON
+    - id: '0407768'
+      name: VIOLETTE ATURINE
+    - id: '0408048'
+      name: VOLLEY CLUB D'ORTHE
+  - name: Lot-et-Garonne
+    clubs:
+    - id: '0476720'
+      name: AL VILLENEUVE SUR LOT
+    - id: '0476722'
+      name: ASPTT MARMANDE VOLLEY-BALL
+    - id: '0476726'
+      name: NERAC VOLLEY-BALL
+    - id: '0478187'
+      name: VOLLEY-BALL BOE BON ENCONTRE
+  - name: Pyrénées-Atlantiques
+    clubs:
+    - id: '0640008'
+      name: ANGLET BEACH BASK
+    - id: '0645994'
+      name: ANGLET OLYMPIQUE
+    - id: '0640011'
+      name: ARRANGOITZEKO URTXINTXAK
+    - id: '0640004'
+      name: AS DU COLLEGE SIMIN PALAY
+    - id: '0640009'
+      name: BAYONNE VOLLEY-BALL
+    - id: '0647586'
+      name: ENTENTE SP BOURNOS DOUMY
+    - id: '0649575'
+      name: FOYER RURAL DE GER
+    - id: '0648903'
+      name: JURANCON CHAPELLE ROUSSE V.B.
+    - id: '0649194'
+      name: LES GENETS DE MESPLEDE
+    - id: '0640001'
+      name: LESCAR PYRENEES VOLLEY-BALL
+    - id: '0648734'
+      name: LONS VOLLEY-CLUB DU MOULIN
+    - id: '0646282'
+      name: MJC LES FLEURS DE PAU
+    - id: '0645948'
+      name: UNION BEARNAISE
+    - id: '0645951'
+      name: VOLLEY BALL DU LUY DE BEARN
+    - id: '0649253'
+      name: VOLLEY-BALL LUZIEN CIBOURIEN
+  - name: Vienne
+    clubs:
+    - id: '0862447'
+      name: ALTERNA STADE POITEVIN VOLLEY BALL
+    - id: '0860001'
+      name: CENTRE D'ANIMATION DE VENDEUVRE DU POITOU (MJC)
+    - id: '0862442'
+      name: CEP POITIERS/ST BENOIT V.B.
+    - id: '0869249'
+      name: CISSE VOLLEY-BALL
+    - id: '0860000'
+      name: CLUB VOLLEY LOISIR 86
+    - id: '0868124'
+      name: CS DE SEVRES ANXAUMONT
+    - id: '0864160'
+      name: CSA CHATELLERAULT
+    - id: '0869542'
+      name: ETOILE SPORTIVE DE BUXEROLLES
+    - id: '0862440'
+      name: F.E.P.S. St JULIEN L'ARS
+    - id: '0869652'
+      name: FONTAINE LE COMTE VOLLEY BALL
+    - id: '0866385'
+      name: LA LIGUGEENNE VOLLEY-BALL
+    - id: '0865203'
+      name: LOUDUN ATHLETIC CLUB
+    - id: '0867534'
+      name: MONTAMISE VOLLEY-BALL
+    - id: '0860002'
+      name: SPORT PASSIONS AVENTURES ET DECOUVERTES
+    - id: '0869541'
+      name: SPORTS ET LOISIRS EN VAL VIENN
+    - id: '0865964'
+      name: UNION SPORTIVE CHAUVIGNY
+    - id: '0867098'
+      name: UNION SPORTIVE CIVRAISIENNE
+    - id: '0866049'
+      name: UNION SPORTIVE VIVONNE
+    - id: '0862446'
+      name: US DE MIGNE-AUXANCES VOLLEY-BALL
+    - id: '0868442'
+      name: VOUILLE VOLLEY BALL
+- name: NOUVELLE CALEDONIE
+  comites:
+  - name: Nouvelle-Calédonie
+    clubs:
+    - id: '09809815'
+      name: A.S. LAGON
+    - id: '09809799'
+      name: A.S. LOSSI
+    - id: '09809797'
+      name: A.S. PAITA
+    - id: '09800086'
+      name: A.S. PTT - NOUMEA
+    - id: '09800044'
+      name: AS DE GOA
+    - id: '09800018'
+      name: AS PROVINCE NORD SECTION VB
+    - id: '09800186'
+      name: AS THUAHAIK JEUNESSE DUMBEA
+    - id: '09800014'
+      name: ASSOCIATION DAOU ART SPORT BELEP
+    - id: '09800187'
+      name: ASSOCIATION DU PERSONNEL DU CHT GASTON BOURRET
+    - id: '09800013'
+      name: ASSOCIATION SPORTIVE DE MONT DORE
+    - id: '09800056'
+      name: ASSOCIATION SPORTIVE JEUNESSE ESPOIR
+    - id: '09800083'
+      name: ASSOCIATION SPORTIVE LOSSI DREHU
+    - id: '09800071'
+      name: ASSOCIATION SPORTIVE PONOZ
+    - id: '09800118'
+      name: ASSOCIATION SPORTIVE WENEKI
+    - id: '09800045'
+      name: CLUB OLYMPIQUE DE KONE
+    - id: '09800052'
+      name: CLUB SPORTIF DE BA
+    - id: '09800085'
+      name: CLUB SPORTIF DE DUMBEA
+    - id: '09809967'
+      name: DUMBEA VOLLEY-BALL
+    - id: '09800042'
+      name: ENTENTE NE DREHU
+    - id: '09800047'
+      name: ENTENTE SPORTIVE MAREENE
+    - id: '09800084'
+      name: ENTENTE SPORTIVE OCEANIENNE DU NORD
+    - id: '09800029'
+      name: JEUNESSE SPORTIVE DE CHEPENEHE
+    - id: '09800088'
+      name: LES BARJOTS DU VOLLEY-BALL-CMO LA FOA
+    - id: '09809796'
+      name: NENGONE SPORT
+    - id: '09809819'
+      name: OLYMPIQUE DE NOUMEA
+    - id: '09800050'
+      name: ONEYDY SPORT
+    - id: '09800079'
+      name: POINDIMIE SPORT VOLLEY
+    - id: '09800048'
+      name: RACINE CLUB NE WETR
+    - id: '09809899'
+      name: RAVEL SPORT
+    - id: '09800087'
+      name: WAA WITU SPORT
+- name: OCCITANIE
+  comites:
+  - name: Ariège
+    clubs:
+    - id: '099513'
+      name: TARASCON FOIX V.B.
+    - id: '098424'
+      name: V.B.C. APPAMEEN
+    - id: '098428'
+      name: VOLLEY-BALL DU COUSERANS
+  - name: Aude
+    clubs:
+    - id: '0114942'
+      name: CARCASSONNE VOLLEY
+    - id: '0117601'
+      name: CASTELNAUDARY VB
+    - id: '0114943'
+      name: CUXAC OUVEILLAN ST MARCEL OLYMPIQUE VOLLEY - COSMO
+    - id: '0119381'
+      name: M.J.C. COURSAN
+    - id: '0114939'
+      name: NARBONNE VOLLEY
+    - id: '0115113'
+      name: UNION SPORTIVE ROUBIANAISE
+    - id: '0114944'
+      name: VOLLEY-BALL CLUB CORBIERES MEDITERRANEE
+    - id: '0117968'
+      name: VOLLEY-BALL GRUISSAN
+    - id: '0117631'
+      name: VOLLEY-BALL LIMOUXIN
+  - name: Aveyron
+    clubs:
+    - id: '0127280'
+      name: MJC DE RODEZ
+    - id: '0120002'
+      name: VOLLEY CLUB VALLON CAUSSES
+  - name: Gard
+    clubs:
+    - id: '0306996'
+      name: ALES AGGLO VOLLEY BALL
+    - id: '0307732'
+      name: NIMES VOLLEY-BALL
+    - id: '0309840'
+      name: VOLLEY BALL GENERAC
+  - name: Gers
+    clubs:
+    - id: '0320002'
+      name: FRJEP EAUZE-LAURAET VOLLEY-BALL
+  - name: Haute-Garonne
+    clubs:
+    - id: '0319689'
+      name: A.S. DE L'UNION VOLLEY-BALL
+    - id: '0310026'
+      name: BEACH VOLLEY TOULOUSAIN
+    - id: '0310032'
+      name: BEACH VOLLEY VIBES
+    - id: '0318376'
+      name: CLUB OLYMPIQUE CARBONNAIS
+    - id: '0310022'
+      name: FONSORBES SEYSSES VOLLEY-BALL
+    - id: '0317037'
+      name: GRENADE VOLLEY BALL
+    - id: '0310034'
+      name: JEUNESSE SPORTIVE KINGDOM VOLLEY-BALL
+    - id: '0310035'
+      name: L'ESPRIT VOLLEY POUR TOUS
+    - id: '0315117'
+      name: MURET VOLLEY-BALL
+    - id: '0319125'
+      name: SPORTING CLUB PLAISANCE TOUCH
+    - id: '0314739'
+      name: T.O.A.C. - T.U.C. VOLLEY-BALL
+    - id: '0311264'
+      name: TOULOUSE ATHLETIC CLUB
+    - id: '0319362'
+      name: UNION SPORTIVE RAMONVILLE V.B.
+    - id: '0319191'
+      name: VOLLEY BALMA QUINT FONSEGRIVES
+  - name: Hautes-Pyrénées
+    clubs:
+    - id: '0650027'
+      name: BIGORRE VOLLEY LOISIR
+    - id: '0656387'
+      name: IBOS VOLLEY
+    - id: '0650029'
+      name: JEUNESSE SPORTIVE OURSBELILLOISE VOLLEY-BALL
+    - id: '0650023'
+      name: SPORT LIBRE MONTGAILLARDAIS
+    - id: '0650025'
+      name: STADE BAGNERAIS VOLLEY-BALL
+    - id: '0656864'
+      name: TARBES ODOS PYRENEES VOLLEY-BALL
+    - id: '0657739'
+      name: VOLLEY BALL LOURDAIS
+    - id: '0650035'
+      name: VOLLEY DES GAVES
+  - name: Hérault
+    clubs:
+    - id: '0347921'
+      name: ACJCLS CASTELNAUVIENNE
+    - id: '0344036'
+      name: AGDE VOLLEY BALL
+    - id: '0343330'
+      name: ARAGO DE SETE VOLLEY-BALL
+    - id: '0340050'
+      name: AS COLLEGE GEORGES CLEMENCEAU
+    - id: '0340040'
+      name: AS VOLLEY GIGEANAIS
+    - id: '0340027'
+      name: AS VOLLEY GRAND-MOTTOIS
+    - id: '0348496'
+      name: AS.SP. V.B MAUGUIO
+    - id: '0345002'
+      name: ASBAM MONTPELLIER
+    - id: '0340031'
+      name: ASC UNIVERSITE MONTPELLIER 2 V.B.
+    - id: '0344410'
+      name: ASLJCROIX ARGENT MONTPELLIER
+    - id: '0340051'
+      name: ASSOCIATION FONTVIELLE VOLLEY
+    - id: '0340015'
+      name: BEZIERS VOLLEY
+    - id: '0348857'
+      name: BOUSQUET BEDARIEUX V.B.
+    - id: '0340044'
+      name: CLUB SPORTIF DES SOURDS DE MONTPELLIER
+    - id: '0340042'
+      name: COURNON VOLLEY-BALL
+    - id: '0347228'
+      name: ENTENTE CASTRIES VOLLEY BALL
+    - id: '0340030'
+      name: GAZELEC BEZIERS MARAUSSAN VOLLEY-BALL
+    - id: '0344525'
+      name: IBM MONTPELLIER
+    - id: '0349150'
+      name: LATTES ASPTT MONTPELLIER V.A.C
+    - id: '0348589'
+      name: LE CRES VOLLEY-BALL
+    - id: '0340029'
+      name: MONTPELLIER BEACH VOLLEY
+    - id: '0349271'
+      name: MONTPELLIER CASTELNAU VOLLEY UNIVERSITE CLUB
+    - id: '0349336'
+      name: SAINT-GELY VOLLEY-BALL
+    - id: '0347482'
+      name: SETE VOLLEY-BALL CLUB
+    - id: '0340022'
+      name: U.S. DU VOLLEY POUSSANNAIS
+    - id: '0340046'
+      name: UGS THAU VOLLEY-BALL
+    - id: '0347538'
+      name: US VILLEVEYRACOISE VB
+    - id: '0347099'
+      name: VBC CLERMONTAIS
+    - id: '0340039'
+      name: VIAS VOLLEY-BALL
+    - id: '0348292'
+      name: VOLLEY BALL DE GIGNAC
+    - id: '0340038'
+      name: VOLLEY CLUB MARSEILLANAIS
+    - id: '0345657'
+      name: VOLLEY OLYMPIQUE MEZOIS
+    - id: '0348380'
+      name: VOLLEY-CLUB VENDROIS
+  - name: Lozère
+    clubs:
+    - id: '0488283'
+      name: MENDE LOZERE VOLLEY-BALL
+  - name: Pyrénées-Orientales
+    clubs:
+    - id: '0660037'
+      name: ASSOCIATION BOURG-MADAME CERDAGNE VOLLEYBALL
+    - id: '0668643'
+      name: CABESTANY OLYMPIQUE CULTUREL VOLLEYBALL
+    - id: '0660013'
+      name: CANET 66 VOLLEY-BALL
+    - id: '0660034'
+      name: CLAIRA SALANQUE VOLLEY-BALL
+    - id: '0660024'
+      name: FJ ILLE SUR TET
+    - id: '0668467'
+      name: PERPIGNAN ROUSSILLON V.B
+    - id: '0668520'
+      name: SAINT-CYPRIEN VOLLEY-BALL
+    - id: '0660019'
+      name: US ATHLETIQUE TOULOUGIENNE
+    - id: '0660032'
+      name: VALLESPIR VOLLEY
+    - id: '0666003'
+      name: VINCA VOLLEY-BALL
+    - id: '0668034'
+      name: VOLLEY BALL ST ESTEVE
+  - name: Tarn
+    clubs:
+    - id: '0817326'
+      name: CASTRES MASSAGUEL VOLLEY BALL CLUB
+    - id: '0812329'
+      name: ENT. PUYGOUZON/CASTELNAU LEVIS
+    - id: '0812328'
+      name: FOYER DE CAMBOUNET/SOR
+    - id: '0819685'
+      name: PUYLAURENS VOLLEY BALL
+    - id: '0818902'
+      name: U.S. CADALENOISE V.B.
+    - id: '0812323'
+      name: UGS AUTAN VOLLEY-BALL
+    - id: '0819413'
+      name: VOLLEY CLUB BASTIDIEN
+    - id: '0812326'
+      name: VOLLEY LABRUGUIEROIS/NYCKEL
+    - id: '0812335'
+      name: VOLLEY-BALL ALBIGEOIS
+    - id: '0812333'
+      name: VOLLEY-BALL DE CAMBON D'ALBI
+  - name: Tarn-et-Garonne
+    clubs:
+    - id: '0826760'
+      name: BEAUMONT LAVIT LOMAGNE VOLLEY-BALL
+    - id: '0826762'
+      name: MONTAUBAN VOLLEY-BALL 82
+    - id: '0820001'
+      name: TERRE DE CONFLUENCE VOLLEY BALL TCVB
+- name: PAYS DE LA LOIRE
+  comites:
+  - name: Loire-Atlantique
+    clubs:
+    - id: '0445720'
+      name: A.C. CHAPELAIN VOLLEY
+    - id: '0440045'
+      name: AS DU CHU DE NANTES
+    - id: '0442447'
+      name: AS. SPORTIVE ET CULTURELLE SAINT DONATIEN
+    - id: '0440054'
+      name: ASB.REZE VOLLEY 44
+    - id: '0442443'
+      name: ASBR VOLLEY-BALL DETENTE
+    - id: '0448406'
+      name: ASC DERVALAISE
+    - id: '0447105'
+      name: ASC ERDRE DONNEAU
+    - id: '0442446'
+      name: ASPTT NANTES
+    - id: '0440034'
+      name: ASSOCIATION DE LOISIR MALVILLE VOLLEY-BALL
+    - id: '0440044'
+      name: ASSOCIATION LA MONTAGNE VOLLEY
+    - id: '0440000'
+      name: ASSOCIATION SPORTIVE DE CASSON VOLLEY-BALL
+    - id: '0440050'
+      name: BEACH VOLLEY NANTES REZE
+    - id: '0447117'
+      name: BLAIN VOLLEY-BALL
+    - id: '0440053'
+      name: CLUB ASSOCIATIF DES AMOUREUX DU VOLLEY-BALL
+    - id: '0440048'
+      name: CLUB SPORTIF DES SOURDS DE NANTES
+    - id: '0446533'
+      name: CONCORDE DE COUERON
+    - id: '0449617'
+      name: ESPERANCE SPORTIVE DE ROUGE
+    - id: '0440046'
+      name: GRANDCHAMP VOLLEY-BALL
+    - id: '0446750'
+      name: JEUNE GARDE DE L ERDRE SUCE
+    - id: '0443000'
+      name: LA BAULE VOLLEY-BALL
+    - id: '0440052'
+      name: LEO NANTES VOLLEY-BALL
+    - id: '0444976'
+      name: LES NEPTUNES NANTES VOLLEY ASSOCIATION
+    - id: '0440024'
+      name: NANTES PLAISIR DU VOLLEY-BALL
+    - id: '0440031'
+      name: NORT ATHLETIC CLUB VOLLEY
+    - id: '0442441'
+      name: ORVAULT VOLLEY-BALL
+    - id: '0440041'
+      name: PORNIC VOLLEY BALL
+    - id: '0448335'
+      name: SAINT-HERBLAIN VOLLEY-BALL
+    - id: '0440047'
+      name: SANTA BREVINA BEACH VOLLEY
+    - id: '0440049'
+      name: SEVRE ET LOIRE VOLLEY BALL
+    - id: '0446523'
+      name: SS ST DENIS MAUVES SUR LOIRE
+    - id: '0449605'
+      name: ST NAZAIRE VB ATLANTIQUE
+    - id: '0440043'
+      name: SYMPHO VOLLEY-BALL TREILLIERES
+    - id: '0448821'
+      name: US BOUGUENAIS VOLLEY-BALL
+    - id: '0440037'
+      name: VERTOU VOLLEY-BALL LOISIRS
+    - id: '0446323'
+      name: VIGNEUX VOLLEY
+    - id: '0449539'
+      name: VOLLEY BALL MESANGER
+    - id: '0442445'
+      name: VOLLEY CLUB CLISSON
+    - id: '0440040'
+      name: VOLLEY CLUB DU LAC
+    - id: '0442442'
+      name: VOLLEY LOISIR SEBASTIENNAIS
+    - id: '0440051'
+      name: VOLLEY-BALL LUCEEN
+  - name: Maine et Loire
+    clubs:
+    - id: '0490023'
+      name: ANGERS SPORTS LAC DE MAINE
+    - id: '0495345'
+      name: AS SAINT-BARTHELEMY D'ANJOU V.B.
+    - id: '0496002'
+      name: AS ST PIERRE ANDREZE
+    - id: '0499607'
+      name: AS VOLLEY-BALL DE MURS-ERIGNE
+    - id: '0498998'
+      name: AS.SP.DE ST-SYLVAIN D'ANJOU
+    - id: '0496228'
+      name: ATHLETIQUE CLUB LONGUEEN
+    - id: '0497783'
+      name: ENTENTE CHOLETAISE VOLLEY-BALL
+    - id: '0490026'
+      name: ENTENTE NORD OUEST ANJOU V.B.
+    - id: '0490032'
+      name: LA CHRISTINA VOLLEY-BALL
+    - id: '0490022'
+      name: LE LION VOLLEY-BALL
+    - id: '0495295'
+      name: SAINT-MACAIRE VOLLEY-BALL
+    - id: '0490035'
+      name: SAUMUR VOLLEY-BALL
+    - id: '0491492'
+      name: SPORTING CLUB DE L OUEST
+    - id: '0490024'
+      name: VOLLEY CLUB DE L'AUTHION
+    - id: '0490033'
+      name: VOLLEY-BALL CENTRE MAUGES
+  - name: Mayenne
+    clubs:
+    - id: '0537307'
+      name: AMICALE LAIQUE D ANDOUILLE
+    - id: '0536357'
+      name: AS SP AMBRIERES
+    - id: '0539224'
+      name: AS. CHATEAU GONTIER VB
+    - id: '0534442'
+      name: ASPTT LAVAL
+    - id: '0530029'
+      name: BACO'SCOOL
+    - id: '0530020'
+      name: BRECE SPORTS VOLLEY
+    - id: '0530030'
+      name: BUREAU DES SPORTS ESTACA CAMPUS OUEST
+    - id: '0535619'
+      name: CLUB ATHLETIQUE EVRONNAIS VOLLEY-BALL
+    - id: '0535922'
+      name: ENTENTE SPORTIVE CRAONNAISE
+    - id: '0538337'
+      name: ENTRAMMES VOLLEY-BALL
+    - id: '0535933'
+      name: ETINCELLE MAYENNE
+    - id: '0534587'
+      name: ETOILE SPORTIVE LAVALLOISE
+    - id: '0530028'
+      name: LOUVERNE SPORTS
+    - id: '0538588'
+      name: UNION SPORTIVE ARGENTREENNE
+    - id: '0538757'
+      name: VOLLEY-BALL L'HUISSERIE
+  - name: Sarthe
+    clubs:
+    - id: '0729696'
+      name: A.S.CHAPELLE SAINT AUBIN
+    - id: '0728408'
+      name: AO RUILLACOISE
+    - id: '0720030'
+      name: AS COLLEGE PASTEUR
+    - id: '0726230'
+      name: C OMNISPORTS CHATEAU DU LOIR
+    - id: '0724042'
+      name: CLUB SPORTIF MAMERTIN
+    - id: '0724826'
+      name: CS SABLONS GAZONFIER LE MANS
+    - id: '0725524'
+      name: ENT.MULSANNE ST-BIEZ ST-OUEN
+    - id: '0726766'
+      name: JEUNES SPORTIFS DE BEAUFAY
+    - id: '0724695'
+      name: JEUNESSE SPORT COULAINES
+    - id: '0725736'
+      name: LA FLECHE VOLLEY-BALL
+    - id: '0720028'
+      name: SABLE VOLLEY-BALL
+    - id: '0723698'
+      name: VELO SPORTS FERTOIS VOLLEY BALL
+    - id: '0720031'
+      name: VOLLEYBALL CLUB YVREEN
+  - name: Vendée
+    clubs:
+    - id: '0856917'
+      name: A.S.L. VENDEE VOLLEY-BALL
+    - id: '0856001'
+      name: AIZENAY VOLLEY-BALL
+    - id: '0857790'
+      name: AS BRUFFIERE DEFONTAINE
+    - id: '0858798'
+      name: CHALLANS VOLLEY-BALL
+    - id: '0857966'
+      name: EPESSES HERBIERS VOLLEY-BALL
+    - id: '0858359'
+      name: EVEIL SPORTIF FLORENTIN VOLLEY-BALL
+    - id: '0859623'
+      name: FRATERNELLE ST CHARLES VB
+    - id: '0858446'
+      name: INTREPIDE VOLLEY DE BEAUREPAIRE
+    - id: '0858891'
+      name: LA ROCHE/YON VOLLEY-BALL
+    - id: '0854988'
+      name: LTSM VOLLEY
+    - id: '0857789'
+      name: MAREUIL SPORTING CLUB
+    - id: '0857865'
+      name: MONTAIGU-VENDEE BOUFFERE VOLLEY-BALL
+    - id: '0859365'
+      name: OYA VOLLEY-BALL
+    - id: '0858889'
+      name: REVEIL SPORTIF VOLLEY-BALL TIFFAUGES
+    - id: '0854977'
+      name: SABLES ETUDIANTS CLUB VOLLEY-BALL
+    - id: '0858913'
+      name: ST MARTIN/ST AUBIN VOLLEY
+    - id: '0858707'
+      name: VENDRENNES VOLLEY-BALL
+    - id: '0855490'
+      name: VOLLEY CLUB FONTENAISIEN
+    - id: '0854985'
+      name: VOLLEY CLUB LOISIR DE CHANTONNAY
+    - id: '0850053'
+      name: VOLLEY CLUB MONTOIS
+    - id: '0854986'
+      name: VOLLEY LOISIRS POUZAUGES
+    - id: '0854987'
+      name: VOLLEY-BALL BOURNEZEAU
+    - id: '0854984'
+      name: VOLLEY-BALL RIEZ VIE
+    - id: '0850054'
+      name: VOLLEYBALL MOUTIERROIS - VBM
+- name: "PROVENCE-ALPES-CÔTE D\x92AZUR"
+  comites:
+  - name: Alpes-Maritimes
+    clubs:
+    - id: '060016'
+      name: ALOHA BEACH CLUB
+    - id: '060007'
+      name: AS CANNES VOLLEY-BALL
+    - id: '060034'
+      name: AS COLLEGE ET LYCEE STANISLAS - FEMININES
+    - id: '060035'
+      name: AS COLLEGE ET LYCEE STANISLAS - MASCULINS
+    - id: '060032'
+      name: AS COLLEGE PIERRE BONNARD FEMININES
+    - id: '060054'
+      name: AS LYCEE CARNOT - FÉMININES
+    - id: '060057'
+      name: AS LYCEE CARNOT - MASCULINS
+    - id: '044318'
+      name: AS LYCEE PIERRE GILLE DE GENNES
+    - id: '060018'
+      name: AS NICOISE DE VOLLEY-BALL
+    - id: '060021'
+      name: AS ROQUEFORTOISE DE VB
+    - id: '060019'
+      name: AS VB COLLEGE LES MIMOSAS
+    - id: '069048'
+      name: AS.SP.LOIS.MUNICIPAUX CANNES
+    - id: '069927'
+      name: ASPTT CAGNES SUR MER
+    - id: '064512'
+      name: ASPTT NICE
+    - id: '062701'
+      name: ASS SPORTIVE DE MONACO
+    - id: '060044'
+      name: BIOT VOLLEY-BALL
+    - id: '068979'
+      name: CANNES AERO SPORTS VOLLEY-BALL
+    - id: '068779'
+      name: CLUB OMNISPORTS DE VALBONNE
+    - id: '060052'
+      name: CONTES VOLLEY-BALL
+    - id: '068669'
+      name: ETOILE SPORTIVE DE VILLENEUVE
+    - id: '060047'
+      name: GROUPE AZUR INTER SPORTS NICE
+    - id: '060055'
+      name: HAKUNA MATATA BEACH VOLLEY
+    - id: '060000'
+      name: LE COLIBRI
+    - id: '060008'
+      name: MANDELIEU LA NAPOULE V.B.
+    - id: '060038'
+      name: MENTON BEACH ET VOLLEY-BALL CLUB
+    - id: '060048'
+      name: MOUGINS COTE D'AZUR VOLLEY-BALL
+    - id: '066927'
+      name: NICE VOLLEY-BALL
+    - id: '062509'
+      name: OLYMPIQUES ANTIBES JUAN PINS
+    - id: '063347'
+      name: PAYS DE FAYENCE VOLLEY-BALL
+    - id: '060036'
+      name: PAYS DE GRASSE VOLLEY-BALL
+    - id: '060041'
+      name: PEGOMAS VAL DE SIAGNE VOLLEY-BALL
+    - id: '060049'
+      name: PEYMEINADE TERRES DE SIAGNE VOLLEY BALL
+    - id: '060053'
+      name: PEYMEINADE VOLLEY-BALL
+    - id: '060050'
+      name: PHENIX MARITIMUM VOLLEY
+    - id: '061297'
+      name: RACING CLUB DE CANNES
+    - id: '060012'
+      name: SPCOC VOLLEY-BALL LA COLLE
+    - id: '068787'
+      name: TRINITE VOLLEY-BALL TEAM
+    - id: '067689'
+      name: US CAGNES VOLLEY-BALL
+    - id: '060051'
+      name: VALLEE-BALL DRAP
+    - id: '068785'
+      name: VENCE VOLLEY-BALL
+    - id: '067686'
+      name: VOLERO LE CANNET COTE D'AZUR
+    - id: '064168'
+      name: VOLLEY-BALL STADE LAURENTIN
+  - name: Alpes-de-Haute-Provence
+    clubs:
+    - id: '047209'
+      name: ASSOCIATION SPORTIVE DU COLLEGE GIONO
+    - id: '054318'
+      name: ASSOCIATION VOLLEY LOISIR BASTIDON
+    - id: '054317'
+      name: BRIANCON CLUB VOLLEY LOISIR
+    - id: '044309'
+      name: ENT PROVEN DIGNE/MANOSQUE V.B.
+    - id: '044310'
+      name: SISTERON VOLLEY-BALL
+    - id: '047208'
+      name: VOLLEY CLUB VOLXIEN
+  - name: Bouches-du-Rhône
+    clubs:
+    - id: '0132365'
+      name: AIX UNIVERSITE CLUB 13 VOLLEY-BALL
+    - id: '0132364'
+      name: AMIS DE L'INSTRUCTION LAIQUE
+    - id: '0132372'
+      name: AS AIRBUS HELICOPTERS VOLLEY
+    - id: '0132371'
+      name: AS COLLEGE AMPERE
+    - id: '0132377'
+      name: AS COLLEGE JEAN GUEHENNO DE LAMBESC
+    - id: '0132363'
+      name: AS COLLEGE PRIVE LA CHESNERAIE
+    - id: '0132378'
+      name: AS COLLEGE ST JOSEPH TIMON DAVID
+    - id: '0133144'
+      name: ASPTT MARSEILLE
+    - id: '0139175'
+      name: AUBAGNE CARNOUX VOLLEY-BALL
+    - id: '0132373'
+      name: BEACH EXPERIENCE
+    - id: '0132379'
+      name: BEACH VOLLEY SAUSSET
+    - id: '0138311'
+      name: BOUC-BEL-AIR VOLLEY-BALL
+    - id: '0132333'
+      name: CLUB VOLLEY-BALL DES CATALANS
+    - id: '0138777'
+      name: COTE BLEUE VOLLEY-BALL
+    - id: '0138350'
+      name: COUDOUX VELAUX LA FARE VOLLEY-BALL
+    - id: '0132376'
+      name: GRAVESON VOLLEY-BALL
+    - id: '0136761'
+      name: ISTRES PROVENCE VOLLEY
+    - id: '0138652'
+      name: LAMBESC SPORTING CLUB
+    - id: '0132346'
+      name: MARIGNANE VOLLEY-BALL
+    - id: '0132348'
+      name: MARSEILLE VOLLEY 13
+    - id: '0134290'
+      name: MARTIGUES VOLLEY-BALL
+    - id: '0132366'
+      name: MASSALIA VOLLEY
+    - id: '0138032'
+      name: PAYS D'AIX VENELLES V.B.
+    - id: '0132351'
+      name: SALON VOLLEY
+    - id: '0138368'
+      name: SCO STE-MARGUERITE
+    - id: '0138932'
+      name: STADE MARSEILLAIS U.C
+    - id: '0136082'
+      name: VITROLLES SPORTS VOLLEY-BALL
+    - id: '0136519'
+      name: VOLLEY BALL FOSSEEN
+    - id: '0139301'
+      name: VOLLEY CLUB MARSEILLE EST
+    - id: '0139148'
+      name: VOLLEY-BALL ARLESIEN
+  - name: Hautes-Alpes
+    clubs:
+    - id: '057390'
+      name: AS LYCEE ARISTIDE BRIAND
+    - id: '057389'
+      name: GAP VOLLEY-BALL
+    - id: '057392'
+      name: VOLLEY CLUB DU GUILLESTROIS
+  - name: Var
+    clubs:
+    - id: '0833357'
+      name: AS COLLEGE GERARD PHILIPPE
+    - id: '0833312'
+      name: AS COLLEGE LA MARQUISANNE
+    - id: '0835359'
+      name: AS LYCEE COSTEBELLE
+    - id: '0836712'
+      name: CLUB SPORTIF BRIGNOLAIS
+    - id: '0833306'
+      name: COLLEGE BERTY ALBRECHT VB
+    - id: '0836296'
+      name: DRAGUIGNAN UNION CLUB VAR VB
+    - id: '0837939'
+      name: ES CANTON DES SOLLIES
+    - id: '0839557'
+      name: FREJUS VAR VOLLEY
+    - id: '0834743'
+      name: LE LUC VOLLEY BALL
+    - id: '0833313'
+      name: LYCEE THOMAS EDISON
+    - id: '0833352'
+      name: ROCBARON CLUB VOLLEY-BALL - RCVB
+    - id: '0833355'
+      name: SAINT-RAPHAEL VOLLEY
+    - id: '0836446'
+      name: SAINTE-MAXIME COGOLIN VOLLEY
+    - id: '0833308'
+      name: SIX FOURS BEACH VOLLEY
+    - id: '0833309'
+      name: SUD SAINTE-BAUME VOLLEY CLUB
+    - id: '0837903'
+      name: UNION ATHLETIQUE VALETTOISE
+    - id: '0833351'
+      name: VIDAUBAN VOLLEY-BALL
+    - id: '0837251'
+      name: VOLLEY BALL OLLIOULAIS
+    - id: '0833353'
+      name: VOLLEY CLUB DE SAINT-MAXIMIN
+    - id: '0839914'
+      name: VOLLEY CLUB HYERES/PIERREFEU LA LONDE
+    - id: '0833310'
+      name: VOLLEY CLUB MEDITERRANEE
+    - id: '0833356'
+      name: VOLLEY CLUB SEYNOIS
+    - id: '0833350'
+      name: VOLLEY PRADETAN GARDEEN
+  - name: Vaucluse
+    clubs:
+    - id: '0845879'
+      name: AS VILLENEUVOISE
+    - id: '0848755'
+      name: AS.SP. CAMARET V.B.
+    - id: '0847646'
+      name: AST VOLLEY-BALL
+    - id: '0842424'
+      name: AVIGNON VOLLEY BALL
+    - id: '0848678'
+      name: CLUB VOLLEY-BALL APTESIEN
+    - id: '0842402'
+      name: COLLEGE JOSEPH ROUMANILLE
+    - id: '0849721'
+      name: DETENTE VERTICALE VEDENAISE
+    - id: '0849374'
+      name: ENTENTE RHONE OUVEZE V.B.
+    - id: '0845878'
+      name: ENTENTE ROQUEMAURE/TAVEL VB
+    - id: '0842404'
+      name: JONQUIERES VOLLEY-BALL
+    - id: '0848981'
+      name: M.J.C. CAVAILLON
+    - id: '0842425'
+      name: U.S. PONTET VOLLEY AVENIR
+    - id: '0846986'
+      name: VOLLEY BALL CARPENTRAS
+    - id: '0848651'
+      name: VOLLEY BEAUCAIRE TARASCON (LE) GRES
+- name: WALLIS ET FUTUNA
+  comites:
+  - name: Wallis et Futuna
+    clubs:
+    - id: '09889899'
+      name: AS MULTISPORTS TAOA
+    - id: '09889884'
+      name: AS ONO VOLLEY-BALL
+    - id: '09889883'
+      name: AS VOLLEY-BALL FATIMA
+    - id: '09889898'
+      name: ASSOCIATION DE VOLLEY-BALL DE FUTUNA
+    - id: '09889823'
+      name: ASSOCIATION SPORTIVE WALLISIENNE
+    - id: '09889880'
+      name: BEACH VOLLEY FUTUNA
+    - id: '09889813'
+      name: CLUB SPORTIF COWAFDIS
+    - id: '09889877'
+      name: CLUB TAINA
+    - id: '09889852'
+      name: CLUB TANOA
+    - id: '09880006'
+      name: MANA AFI
+    - id: '09889811'
+      name: MUTLISPORTS AVA MAFOA
+    - id: '09889808'
+      name: NIU TEAM OLYMPIQUE ATTITUDE
+    - id: '09889866'
+      name: PASILIKA VOLLEY-BALL
+    - id: '09889814'
+      name: PELENOA VOLLEY-BALL
+    - id: '09889843'
+      name: TOLOKE VOLLEY-BALL

@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VEEC: Match Live Score</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/static/favicon.png" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <!-- Players -->
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flv.js@latest"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="left">
+        <img src="/static/logo-light.png" alt="Logo" class="logo" id="logo">
+      </div>
+
+      <div class="center">
+        <h1>Match Live Score</h1>
+      </div>
+
+      <div class="right">
+        <!-- 🎥 Affichage vidéo (même design/tailles) -->
+        <button id="videoToggle" class="icon-btn" aria-label="Afficher/Masquer la vidéo" title="Afficher/Masquer la vidéo">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="tone-1" d="M15 8.5V7a2 2 0 0 0-2-2H5A2 2 0 0 0 3 7v10a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-1.5l4 2.5V6l-4 2.5Z"/>
+            <rect class="tone-2" x="5" y="6" width="8" height="12" rx="1.5"/>
+          </svg>
+        </button>
+
+        <!-- 🌗 Thème (même design/tailles) -->
+        <button id="themeToggle" class="icon-btn" aria-label="Basculer le thème" title="Thème clair / sombre">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle class="tone-2" cx="12" cy="12" r="9"/>
+            <path class="tone-1" d="M16 12a7 7 0 1 1-7-7 6 6 0 0 0 7 7Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container">
+
+    <!-- BLOC VIDEO (au-dessus du premier bloc) -->
+    <section id="videoSection" class="card video-card" style="display:none;">
+      <h3 class="centered">Live</h3>
+
+      <div class="video-wrap">
+        <video id="liveVideo" class="video" playsinline controls></video>
+      </div>
+
+      <div class="video-controls">
+        <!-- plus de sélection de type / URL — on utilise l’URL SRS codée en dur -->
+        <button id="btnPlay" class="btn">▶︎</button>
+        <button id="btnStop" class="btn">■</button>
+      </div>
+    </section>
+    <!-- / BLOC VIDEO -->
+
+    <!-- Bloc 1: contrôles rapides -->
+    <section class="card quick">
+      <div class="quick-grid">
+        <div class="group">
+          <h3 class="centered">Set en cours</h3>
+
+          <div class="score-row">
+            <div class="col">
+              <div class="lbl centered" id="labelA">A</div>
+              <div class="btnrow">
+                <button id="aDec" class="btn">−</button>
+                <input id="aScore" type="number" inputmode="numeric" class="field-input score-input" />
+                <button id="aInc" class="btn">+</button>
+              </div>
+            </div>
+            <div class="col">
+              <div class="lbl centered" id="labelB">B</div>
+              <div class="btnrow">
+                <button id="bDec" class="btn">−</button>
+                <input id="bScore" type="number" inputmode="numeric" class="field-input score-input" />
+                <button id="bInc" class="btn">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="nextSet" class="btn">➡️ Prochain set</button>
+            <button id="resetSet" class="btn">🔄 Reset set</button>
+            <button id="swapTeams" class="btn">🔁 Inverser équipes</button>
+            <button id="resetMatch" class="btn btn-danger">🧹 Reset match</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloc 2: champs détaillés -->
+    <section id="controls" class="card">
+      <div id="setBar" class="set-bar"></div>
+
+      <div class="ab-grid">
+        <div id="abHeader" class="fullspan"></div>
+        <div id="colA"><div class="col-title centered">Équipe A</div></div>
+        <div id="colB"><div class="col-title centered">Équipe B</div></div>
+      </div>
+
+      <div id="colMisc" class="misc-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="appVersion" class="muted">v—</span>
+  </footer>
+
+  <script>
+  // Thème
+  (function initTheme(){
+    const t = localStorage.getItem("theme") || "light";
+    document.documentElement.setAttribute("data-theme", t);
+  })();
+
+  const state = { fields: {} };
+
+  const SRS = {
+    HTTP_BASE: "https://live-web.dev.valdeurope-volley.fr",
+    APP: "live",
+    STREAM: "overlay"
+  };
+  // Construit les endpoints à partir de la conf
+  function srsUrls() {
+    const base = SRS.HTTP_BASE.replace(/\/+$/,'');
+    const path = `/${SRS.APP}/${SRS.STREAM}`;
+    return {
+      hls: `${base}${path}.m3u8`,
+      flv: `${base}${path}.flv`,
+      mp4: `${base}${path}.mp4` // optionnel si tu sers un mp4 progressif
+    };
+  }
+
+  const VIDEO_DEFAULT = "flv";
+
+  function el(tag, cls, text){ const e=document.createElement(tag); if(cls) e.className=cls; if(text!=null) e.textContent=text; return e; }
+  async function api(path, opts={}){
+    const headers = {"Content-Type":"application/json"};
+    opts.headers = Object.assign({}, headers, opts.headers || {});
+    const res = await fetch(path, opts);
+    if(!res.ok){ throw new Error(await res.text()); }
+    return res.json();
+  }
+  function debounce(fn,ms){ let t; return (...a)=>{ clearTimeout(t); t=setTimeout(()=>fn(...a),ms); }; }
+
+  // ==== VIDEO LOGIC simplifiée (Auto/HLS) ====
+  let flvPlayer = null;
+  let hlsPlayer = null;
+
+  function stopVideo(){
+    const video = document.getElementById("liveVideo");
+    try{
+      if(hlsPlayer){ hlsPlayer.destroy(); hlsPlayer = null; }
+      if(flvPlayer){ flvPlayer.unload(); flvPlayer.detachMediaElement(); flvPlayer.destroy(); flvPlayer = null; }
+      video.pause();
+      video.removeAttribute("src");
+      video.load();
+    }catch(e){}
+  }
+
+  function hlsSupportedNatively(video){
+    return video.canPlayType('application/vnd.apple.mpegurl');
+  }
+
+  async function playVideo(){
+    const video = document.getElementById("liveVideo");
+    const urls = srsUrls();
+    stopVideo();
+
+    // Choix du type
+    let type = VIDEO_DEFAULT; // "auto" ou "hls"
+    if(type === "auto"){
+      if(window.Hls && Hls.isSupported()) type = "hls";
+      else if(hlsSupportedNatively(video)) type = "hls";
+      else if(window.flvjs && flvjs.isSupported()) type = "flv";
+      else type = "mp4";
+    }
+
+    if(type === "hls"){
+      if(window.Hls && Hls.isSupported()){
+        hlsPlayer = new Hls();
+        hlsPlayer.loadSource(urls.hls);
+        hlsPlayer.attachMedia(video);
+        hlsPlayer.on(Hls.Events.MANIFEST_PARSED, () => video.play());
+      }else if(hlsSupportedNatively(video)){
+        video.src = urls.hls;
+        video.play();
+      }else{
+        alert("HLS non supporté par ce navigateur.");
+      }
+      return;
+    }
+
+    if(type === "flv"){
+      if(window.flvjs && flvjs.isSupported()){
+        flvPlayer = flvjs.createPlayer({type:'flv', url: urls.flv});
+        flvPlayer.attachMediaElement(video);
+        flvPlayer.load();
+        flvPlayer.play();
+      }else{
+        alert("HTTP-FLV non supporté par ce navigateur.");
+      }
+      return;
+    }
+
+    // Fallback MP4 / progressif
+    video.src = urls.mp4;
+    video.play();
+  }
+
+  // ==== FIELDS/UI ====
+  function buildNumberField(key, spec){
+    const wrap=el("div","field centered");
+    const label=el("label","centered",spec.label);
+    const row=el("div","row");
+    const dec=el("button","btn","−");
+    const input=el("input");
+    input.type="number";
+    input.inputMode="numeric";
+    input.classList.add("field-input");
+    if(spec.min!=null) input.min=spec.min;
+    if(spec.max!=null) input.max=spec.max;
+    input.value=spec.value||0;
+    const inc=el("button","btn","+");
+    row.appendChild(dec); row.appendChild(input); row.appendChild(inc); wrap.appendChild(label); wrap.appendChild(row);
+    inc.onclick=async()=>{ const r=await api(`/api/fields/${key}/inc`,{method:"POST",body:JSON.stringify({step:1})}); input.value=r.value; };
+    dec.onclick=async()=>{ const r=await api(`/api/fields/${key}/inc`,{method:"POST",body:JSON.stringify({step:-1})}); input.value=r.value; };
+    input.oninput=debounce(async()=>{ const r=await api(`/api/fields/${key}`,{method:"PUT",body:JSON.stringify({value:input.value})}); input.value=r.value; },200);
+    return wrap;
+  }
+
+  function buildPatternField(key, spec){
+    const wrap=el("div","field centered");
+    const label=el("label","centered",spec.label);
+    const input=el("input");
+    input.type="text";
+    input.value=spec.value||"";
+    input.placeholder=spec.pattern||"";
+    input.classList.add("field-input");
+    input.oninput=debounce(async()=>{
+      try{ await api(`/api/fields/${key}`,{method:"PUT",body:JSON.stringify({value:input.value})}); input.classList.remove("invalid"); }
+      catch(e){ input.classList.add("invalid"); }
+    },250);
+    wrap.appendChild(label); wrap.appendChild(input);
+    return wrap;
+  }
+
+  const HIDE_KEYS = new Set([
+  "serving",
+  "timer",
+  "a_timeouts",
+  "b_timeouts",
+  "period",
+  "a_fouls",   // <-- ajouté
+  "b_fouls"    // <-- ajouté
+  ]);
+  
+  function attachField(container, key, spec){
+    if (HIDE_KEYS.has(key)) return;
+    let node;
+    if (spec.type==="number") node=buildNumberField(key,spec);
+    else if (spec.type==="pattern") node=buildPatternField(key,spec);
+    else node=buildTextField(key,spec);
+    container.appendChild(node);
+  }
+
+
+  let CLUBS_TREE = { leagues: [] };
+
+  async function fetchClubsTree(){
+    try{
+      const res = await fetch("/api/clubs_tree");
+      const data = await res.json();
+      CLUBS_TREE = data && Array.isArray(data.leagues) ? data : { leagues: [] };
+    }catch(_){
+      CLUBS_TREE = { leagues: [] };
+    }
+  }
+
+  function buildLeagueCommitteeClub(side /* "a" | "b" */){
+    // wrapper
+    const wrap = el("div","field");
+    const title = el("label","centered",`Équipe ${side.toUpperCase()} : Sélection du logo du club`);
+    wrap.appendChild(title);
+
+    // container des 3 selects (ligne responsive)
+    const row = el("div","lcc-row");
+    const selL = document.createElement("select");
+    const selC = document.createElement("select");
+    const selB = document.createElement("select");
+    [selL, selC, selB].forEach(s => { s.className = "field-input"; });
+
+    // helpers options
+    function opt(val, txt){ const o=document.createElement("option"); o.value=val; o.textContent=txt; return o; }
+
+    function fillLeagues(){
+      selL.innerHTML = "";
+      selL.appendChild(opt("", "— Ligue —"));
+      CLUBS_TREE.leagues.forEach(lg=>{
+        selL.appendChild(opt(lg.id, `${lg.name}`));
+      });
+    }
+    function fillCommittees(leagueId){
+      selC.innerHTML = "";
+      selC.appendChild(opt("", "— Comité —"));
+      const lg = CLUBS_TREE.leagues.find(l=>l.id===leagueId);
+      (lg?.committees||[]).forEach(ct=>{
+        selC.appendChild(opt(ct.id, `${ct.name}`));
+      });
+    }
+    function fillClubs(leagueId, committeeId){
+      selB.innerHTML = "";
+      selB.appendChild(opt("", "— Club —"));
+      const lg = CLUBS_TREE.leagues.find(l=>l.id===leagueId);
+      const ct = (lg?.committees||[]).find(c=>c.id===committeeId);
+      (ct?.clubs||[]).forEach(cb=>{
+        selB.appendChild(opt(cb.id, `${cb.name} (${cb.id})`));
+      });
+    }
+
+    // valeurs initiales si on a déjà un club_id (pour pré-sélectionner la ligue+comité)
+    const keyClub = side === "a" ? "a_club_id" : "b_club_id";
+    const curClubId = (state.fields[keyClub]?.value || "").trim();
+
+    fillLeagues();
+
+    if (curClubId) {
+      // retrouver le triplet ligue/comité/club
+      let found = null;
+      for (const lg of CLUBS_TREE.leagues){
+        for (const ct of (lg.committees||[])){
+          const cb = (ct.clubs||[]).find(x=>x.id===curClubId);
+          if (cb){ found = { lg, ct, cb }; break; }
+        }
+        if (found) break;
+      }
+      if (found){
+        selL.value = found.lg.id;
+        fillCommittees(found.lg.id);
+        selC.value = found.ct.id;
+        fillClubs(found.lg.id, found.ct.id);
+        selB.value = found.cb.id;
+      } else {
+        fillCommittees(""); fillClubs("","");
+      }
+    } else {
+      fillCommittees(""); fillClubs("","");
+    }
+
+    selL.onchange = ()=>{
+      fillCommittees(selL.value);
+      selC.value = "";
+      fillClubs(selL.value, "");
+      selB.value = "";
+      // pas d'écriture tant que club non choisi
+    };
+
+    selC.onchange = ()=>{
+      fillClubs(selL.value, selC.value);
+      selB.value = "";
+    };
+
+    selB.onchange = debounce(async ()=>{
+      const clubId = selB.value || "";
+      try{
+        await api(`/api/fields/${keyClub}`, {
+          method: "PUT",
+          body: JSON.stringify({ value: clubId })
+        });
+      }catch(_){
+        alert("Impossible d'enregistrer l'ID club.");
+      }
+    }, 150);
+
+    row.appendChild(selL);
+    row.appendChild(selC);
+    row.appendChild(selB);
+    wrap.appendChild(row);
+    return wrap;
+  }
+
+  async function load(){
+    const data = await api("/api/fields",{method:"GET"});
+    state.fields=data.fields||{};
+
+    // Charger l'arbre ligue→comité→clubs
+    await fetchClubsTree();
+
+    // Noms dynamiques
+    const aName = state.fields.a_name?.value?.trim();
+    const bName = state.fields.b_name?.value?.trim();
+    document.getElementById("labelA").textContent = aName ? `A — ${aName}` : "A";
+    document.getElementById("labelB").textContent = bName ? `B — ${bName}` : "B";
+
+    // Scores init
+    const aScore=document.getElementById("aScore");
+    const bScore=document.getElementById("bScore");
+    aScore.value=state.fields.a_setscore?.value||0;
+    bScore.value=state.fields.b_setscore?.value||0;
+
+    // Colonnes A/B + divers
+    const colA=document.getElementById("colA");
+    const colB=document.getElementById("colB");
+    const colMisc=document.getElementById("colMisc");
+    const setBar=document.getElementById("setBar");
+    const abGrid = document.querySelector(".ab-grid");
+
+    Array.from(colA.querySelectorAll(".field")).forEach(n=>n.remove());
+    Array.from(colB.querySelectorAll(".field")).forEach(n=>n.remove());
+    colMisc.innerHTML="";
+    setBar.innerHTML="";
+
+    // "Set en cours" en haut (pleine largeur)
+    if (state.fields.set_current && !HIDE_KEYS.has("set_current")) {
+      attachField(setBar, "set_current", state.fields.set_current);
+    }
+
+    const abHeader = document.getElementById("abHeader");
+    abHeader.innerHTML = ""; // vide le slot
+
+    // 👉 Champ "Titre général" (overlay) en tête du bloc 'Divers' et en pleine largeur
+    const titleSpec = state.fields.title || { label: "Titre événement", type: "text", value: "" };
+    const titleNode = buildTextField("title", titleSpec);
+    titleNode.classList.add("fullspan");
+    abHeader.appendChild(titleNode);
+
+    // Insérer les 3 listes en cascade tout en haut (A puis B)
+    colA.appendChild(buildLeagueCommitteeClub("a"));
+    colB.appendChild(buildLeagueCommitteeClub("b"));
+
+    Object.entries(state.fields).forEach(([k,s])=>{
+      if (k === "set_current") return;
+      if (HIDE_KEYS.has(k)) return;
+      if (k.startsWith("a_")) return attachField(colA,k,s);
+      if (k.startsWith("b_")) return attachField(colB,k,s);
+      if (k === "title") return; // déjà ajouté au-dessus
+      attachField(colMisc,k,s);
+    });
+  }
+
+  function bindQuick(){
+    const aScore=document.getElementById("aScore");
+    const bScore=document.getElementById("bScore");
+    document.getElementById("aInc").onclick=async()=>{ const r=await api("/api/fields/a_setscore/inc",{method:"POST",body:JSON.stringify({step:1})}); aScore.value=r.value; };
+    document.getElementById("aDec").onclick=async()=>{ const r=await api("/api/fields/a_setscore/inc",{method:"POST",body:JSON.stringify({step:-1})}); aScore.value=r.value; };
+    document.getElementById("bInc").onclick=async()=>{ const r=await api("/api/fields/b_setscore/inc",{method:"POST",body:JSON.stringify({step:1})}); bScore.value=r.value; };
+    document.getElementById("bDec").onclick=async()=>{ const r=await api("/api/fields/b_setscore/inc",{method:"POST",body:JSON.stringify({step:-1})}); bScore.value=r.value; };
+
+    document.getElementById("nextSet").onclick=()=>api("/api/actions/next_set",{method:"POST"}).catch(e=>alert(e.message));
+    document.getElementById("resetSet").onclick=()=>api("/api/actions/reset_set",{method:"POST"}).catch(e=>alert(e.message));
+    document.getElementById("swapTeams").onclick = () =>
+      api("/api/actions/swap_teams", { method: "POST" })
+        .then(() => load())      // recharger l’UI (listes Ligue/Comité/Club prennent les nouvelles valeurs)
+        .catch(e => alert(e.message));
+    document.getElementById("resetMatch").onclick=()=>api("/api/actions/reset_match",{method:"POST"}).catch(e=>alert(e.message));
+
+    // Thème
+    document.getElementById("themeToggle").onclick = ()=>{
+      const cur = document.documentElement.getAttribute("data-theme") || "dark";
+      const next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+    };
+
+    // Vidéo
+    document.getElementById("btnPlay").onclick = playVideo;
+    document.getElementById("btnStop").onclick = stopVideo;
+  }
+
+  function setupWS(){
+    try{
+      const wsProto=location.protocol==="https:"?"wss":"ws";
+      const ws=new WebSocket(wsProto + "://" + location.host + "/ws");
+      ws.onmessage=()=>load();
+    }catch(e){ console.warn("WS indisponible",e); }
+  }
+
+  // Version
+  (function loadVersion(){
+    const tgt = document.getElementById("appVersion");
+    fetch("/static/version.txt")
+      .then(r => r.ok ? r.text() : Promise.reject())
+      .then(t => { tgt.textContent = (t||"").trim() || "v—"; })
+      .catch(() => { tgt.textContent = "v—"; });
+  })();
+
+  bindQuick(); setupWS(); load();
+
+  function setVideoVisible(show){
+    const sec = document.getElementById("videoSection");
+    if(!sec) return;
+    if(show){
+      sec.style.display = "";
+    }else{
+      // on masque et on stoppe la lecture
+      stopVideo();
+      sec.style.display = "none";
+    }
+    localStorage.setItem("show_video", show ? "1" : "0");
+    // UI: état du bouton
+    const btn = document.getElementById("videoToggle");
+    if(btn) btn.classList.toggle("is-off", !show);
+  }
+
+  function initVideoVisibility(){
+    const saved = localStorage.getItem("show_video");
+    // Masqué par défaut si aucune valeur enregistrée
+    const show = saved === "1";   // <-- au lieu de saved !== "0"
+    setVideoVisible(show);
+  }
+
+  function bindVideoControls(){
+    document.getElementById("btnPlay").onclick = playVideo;
+    document.getElementById("btnStop").onclick = stopVideo;
+
+    const vbtn = document.getElementById("videoToggle");
+    if(vbtn){
+      vbtn.onclick = ()=>{
+        const sec = document.getElementById("videoSection");
+        const isHidden = sec && sec.style.display === "none";
+        setVideoVisible(isHidden); // si caché -> montrer, sinon cacher
+      };
+    }
+  }
+
+  // Appels d'init
+  bindVideoControls();
+  initVideoVisibility();
+
+  function buildTextField(key, spec){
+    const wrap=el("div","field centered");
+    const label=el("label","centered",spec.label);
+    const input=el("input");
+    input.type="text";
+    input.value=spec.value||"";
+    input.placeholder=spec.label;
+    input.classList.add("field-input");
+    input.oninput=debounce(async()=>{
+      await api(`/api/fields/${key}`,{method:"PUT",body:JSON.stringify({value:input.value})});
+    },10000); // délai augmenté à 10 secondes
+
+    wrap.appendChild(label); 
+    wrap.appendChild(input);
+    return wrap;
+  }                 
+
+  </script>
+</body>
+</html>

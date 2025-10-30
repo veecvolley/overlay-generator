@@ -1,0 +1,11 @@
+services:
+  overlay-generator:
+    build: .
+    container_name: overlay-generator
+    environment:
+      - OVERLAY_DIR=/overlay
+    volumes:
+      - ./overlay:/overlay
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

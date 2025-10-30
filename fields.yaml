@@ -1,0 +1,47 @@
+# Profil "Volley Pro" — plus de champs et historique set par set
+fields:
+  # Identités
+  a_name: { file: a_name.txt, label: "Équipe A : Nom court", type: text }
+  b_name: { file: b_name.txt, label: "Équipe B : Nom court", type: text }
+
+  # Service en cours (A|B)
+  serving: { file: serving.txt, label: "Service (A/B)", type: pattern, pattern: "^[AB]$" }
+
+  # Set courant et scores du set
+  set_current: { file: set_current.txt, label: "Set en cours", type: number, min: 1, max: 5 }
+  a_setscore: { file: a_setscore.txt, label: "A : Score du set", type: number, min: 0, max: 50 }
+  b_setscore: { file: b_setscore.txt, label: "B : Score du set", type: number, min: 0, max: 50 }
+
+  # Sets gagnés (match)
+  a_sets: { file: a_sets.txt, label: "A : Sets gagnés", type: number, min: 0, max: 5 }
+  b_sets: { file: b_sets.txt, label: "B : Sets gagnés", type: number, min: 0, max: 5 }
+
+  # Time-outs restants (0..2)
+  a_timeouts: { file: a_timeouts.txt, label: "A : Time-outs", type: number, min: 0, max: 2 }
+  b_timeouts: { file: b_timeouts.txt, label: "B : Time-outs", type: number, min: 0, max: 2 }
+
+  # Fautes / pénalités (optionnel)
+  a_fouls: { file: a_fouls.txt, label: "A : Fautes", type: number, min: 0, max: 99 }
+  b_fouls: { file: b_fouls.txt, label: "B : Fautes", type: number, min: 0, max: 99 }
+
+  # Historique set par set (points finaux)
+  set1_a: { file: set1_a.txt, label: "Set 1 : A", type: number, min: 0, max: 50 }
+  set1_b: { file: set1_b.txt, label: "Set 1 : B", type: number, min: 0, max: 50 }
+  set2_a: { file: set2_a.txt, label: "Set 2 : A", type: number, min: 0, max: 50 }
+  set2_b: { file: set2_b.txt, label: "Set 2 : B", type: number, min: 0, max: 50 }
+  set3_a: { file: set3_a.txt, label: "Set 3 : A", type: number, min: 0, max: 50 }
+  set3_b: { file: set3_b.txt, label: "Set 3 : B", type: number, min: 0, max: 50 }
+  set4_a: { file: set4_a.txt, label: "Set 4 : A", type: number, min: 0, max: 50 }
+  set4_b: { file: set4_b.txt, label: "Set 4 : B", type: number, min: 0, max: 50 }
+  set5_a: { file: set5_a.txt, label: "Set 5 : A", type: number, min: 0, max: 50 }
+  set5_b: { file: set5_b.txt, label: "Set 5 : B", type: number, min: 0, max: 50 }
+
+  # Infos complémentaires
+  period: { file: period.txt, label: "Libellé période (ex: Set 1)", type: text }
+  #timer: { file: timer.txt, label: "Timer (MM:SS)", type: pattern, pattern: "^\d{2}:\d{2}$" }
+
+  # --- Sélection de club (écrit l'ID du club) ---
+  a_club_id: { file: a_club_id.txt, label: "Équipe A : Club (ID)", type: text }
+  b_club_id: { file: b_club_id.txt, label: "Équipe B : Club (ID)", type: text }
+
+  title: { file: title.txt, label: "Titre",  type: text }
